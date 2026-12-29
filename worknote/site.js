@@ -40,6 +40,7 @@
     const a=m.android;
     if(m.schema!==1||!a||!Number.isSafeInteger(a.versionCode)||a.versionCode<3||!/^\d+\.\d+\.\d+(?:[-.][\w.]+)?$/.test(a.version)||!Number.isSafeInteger(a.size)||a.size<=0||!/^[a-f0-9]{64}$/i.test(a.sha256)||a.path!=='/api/mobile/updates/android/'+a.versionCode+'.apk')return;
     all('.android-download').forEach(link=>link.href=a.path);
+    if(/^\d+\.\d+\.\d+$/.test(a.version))all('.android-mirror').forEach(link=>link.href='https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v'+a.version+'-beta.1/WorkNote-v'+a.version+'-android.apk');
     $('#android-version').textContent='v'+a.version;$('#android-size').textContent=(a.size/1048576).toFixed(1)+' MiB';$('#android-sha').textContent=a.sha256;
     if(typeof a.notes==='string')$('#android-notes').textContent=a.notes;
   }).catch(()=>{});

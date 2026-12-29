@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.1.2",
-    "versionCode": 4,
-    "size": 81088609,
-    "sha256": "956599fd7572962ae8885132c8dc30448b6821799aae675f0ac71b59d2d4d528",
-    "notes": "内置官方免费升级源与 WorkNote 官网入口；自定义更新服务器可覆盖及恢复默认。",
-    "path": "/api/mobile/updates/android/4.apk"
+    "version": "1.1.3",
+    "versionCode": 5,
+    "size": 81158241,
+    "sha256": "408934a7455a5031f620dca7ac5e500ed3e06a1546092579228f356b1dbda5c9",
+    "notes": "悬浮时间选择、拖动进度、自定义待办类型、动态速记横线、欢迎页与引导、七主题动画、双源测速与安全回退。",
+    "path": "/api/mobile/updates/android/5.apk"
   }
 }
