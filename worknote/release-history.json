@@ -3,10 +3,42 @@
   "releases": [
     {
       "platform": "android",
+      "version": "1.2.0",
+      "build": 10,
+      "tag": "mobile-v1.2.0-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T09:02:46Z",
+      "title": "效率工具与离线同步",
+      "requirements": "原签名覆盖升级 · Android 7.0+ · 3 ABI · 手机/平板",
+      "size": 72829902,
+      "filename": "WorkNote-v1.2.0-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Release APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.0-beta.1/WorkNote-v1.2.0-android.apk"
+        },
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/10.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.2.0-beta.1",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.0-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "子任务、标签、自定义智能清单；重复待办支持单次/系列编辑及跳过，完成后一次生成下一期和工作日志。",
+        "新增日/周/月日历与可拖动时间块、时长调整；多次及重复提醒，通知权限和准时性设置。",
+        "番茄专注、任务关联与日志；四象限重要紧急分类、习惯打卡及统计。",
+        "中文自然语言录入日期时间和重复计划，用户确认后一次保存；系统语音支持权限披露；Android 今日桌面小组件及快捷入口。",
+        "可选前台个人云同步；局域网、蓝牙直连采用一次性完整邀请码/二维码和双方指纹，加密传输并保护冲突，不能把私有设备配置传到对端。",
+        "七主题保留原角色、图标、字体与首页；手机、平板分别布局，更新弹窗及符合系统条件的一键升级。Android 真机射频、通知、语音及桌面宿主仍待验收。"
+      ]
+    },
+    {
+      "platform": "android",
       "version": "1.1.7",
       "build": 9,
       "tag": "mobile-v1.1.7-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T07:21:21Z",
       "title": "用户操作闭环体验修正",
       "requirements": "同原签名 · Android 7.0+ · 3 ABI · 手机/平板",

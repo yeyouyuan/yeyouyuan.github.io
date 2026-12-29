@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.1.7",
-    "versionCode": 9,
-    "size": 72280702,
-    "sha256": "4993ef2935ae6f66a99453714a46f3c072a13cad3b7bc884c33181e9ce99d7a9",
-    "notes": "修复关闭未保存表单无提示、登录期间速记草稿丢失、任务查询筛选切换重置、速记转待办无法设置时分、长收件箱文本显示等操作问题；更新清单回前台检查间隔30分钟，保留数据、主题及平板布局。",
-    "path": "/api/mobile/updates/android/9.apk"
+    "version": "1.2.0",
+    "versionCode": 10,
+    "size": 72829902,
+    "sha256": "b30cc96c887c6338e6ac00883ef271a011aa9ea9e51d397cd2e8f176c8bdbd84",
+    "notes": "新增任务子清单、标签、重复任务、多次提醒、日周月日历拖动、番茄专注、四象限、习惯打卡、智能清单、中文快速录入、语音、Android桌面入口、可选前台云同步及局域网和蓝牙加密直连；七主题与独立平板适配。",
+    "path": "/api/mobile/updates/android/10.apk"
   }
 }
