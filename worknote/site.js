@@ -47,7 +47,7 @@
   };
   const device=platformSent();
   const windowsZip='https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip';
-  const officialManualRelease={version:'1.2.0',path:'https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.0-beta.1/WorkNote-v1.2.0-android.apk'};
+  const officialManualRelease={version:'1.2.1',path:'https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.1-beta.1/WorkNote-v1.2.1-android.apk'};
   let currentAndroid={...officialManualRelease};
   function applyRecommendation() {
     const rec={

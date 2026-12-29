@@ -3,10 +3,42 @@
   "releases": [
     {
       "platform": "android",
+      "version": "1.2.1",
+      "build": 11,
+      "tag": "mobile-v1.2.1-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T11:00:34Z",
+      "title": "像素体验与快捷工作流",
+      "requirements": "原签名覆盖升级 · Android 7.0+ · 3 ABI · 手机/平板",
+      "size": 72911822,
+      "filename": "WorkNote-v1.2.1-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Release APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.1-beta.1/WorkNote-v1.2.1-android.apk"
+        },
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/11.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.2.1-beta.1",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.1-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "像素主题采用确认过的浮层书签菜单，保留原插画、周日期条与任务布局；按用途整理入口，减少导航占用。",
+        "我的与设置独立，支持系统字号、手动字号和列表密度；提醒、主题、启动动画、隐私、更新分组。",
+        "新建待办默认仅录入必要内容，高级任务属性按需展开；项目与收藏与现有待办、智能清单共用真实数据。",
+        "速记与收件箱分离、点击记录查看完整正文；图片预览按原比例显示，支持打开详情及放大。",
+        "修复短文无法进入全文、长文本折叠和图片裁剪问题；保留以前的七套主题、扩展能力和签名数据，其他主题布局未重做。",
+        "真实 React Native Web 运行及单元回归通过；仍需 Android 真机验证系统字号、附件解码、系统提醒和硬件相关操作。"
+      ]
+    },
+    {
+      "platform": "android",
       "version": "1.2.0",
       "build": 10,
       "tag": "mobile-v1.2.0-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T09:02:46Z",
       "title": "效率工具与离线同步",
       "requirements": "原签名覆盖升级 · Android 7.0+ · 3 ABI · 手机/平板",
