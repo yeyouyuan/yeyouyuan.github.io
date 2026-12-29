@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "platform": "android",
+      "version": "1.1.3",
+      "build": 5,
+      "tag": "mobile-v1.1.3-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T13:58:34+08:00",
+      "title": "用起来更顺手",
+      "requirements": "同原签名 · Android 7.0+ · 3 ABI",
+      "size": 81158241,
+      "filename": "WorkNote-v1.1.3-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/5.apk"
+        },
+        {
+          "label": "Git 仓库 APK",
+          "url": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.3-beta.1/WorkNote-v1.1.3-android.apk"
+        }
+      ],
+      "releaseUrl": "https://git.i-nac.shop/administrator/worknote/releases/tag/mobile-v1.1.3-beta.1",
+      "checksumUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.3-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "审计表单字段，改进首次保存、重复提交保护、保存反馈与项目分组保留。",
+        "日期点选、轻量底部悬浮时分滚轮、可拖动完成进度。",
+        "六类基础待办类型与自定义新增、按类型筛选；速记横线随正文增长和删减。",
+        "七主题柔和过渡、主题欢迎页和三步首次引导，可跳过、可重看，不强制登录。",
+        "GitHub Pages 与公开 Git 双升级源；同版本校验一致时小段测速，失败安全回退。",
+        "共享云端新待办类别需配套后端；真机安装和软键盘体验仍需设备确认。",
+        "已知问题：Android 原生首次保存可能因文件异步写入时序报错，后续修复版本将消除该缺陷；出现报错时先核对实际记录。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.1.2",
+      "build": 4,
+      "tag": "mobile-v1.1.2-beta.1",
+      "latest": false,
+      "publishedAt": "2026-12-29T13:16:13+08:00",
+      "title": "官方升级源与官网",
+      "requirements": "同原签名 · Android 7.0+ · 3 ABI",
+      "size": 81088609,
+      "filename": "WorkNote-v1.1.2-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/4.apk"
+        },
+        {
+          "label": "Git 仓库 APK",
+          "url": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.2-beta.1/WorkNote-v1.1.2-android.apk"
+        }
+      ],
+      "releaseUrl": "https://git.i-nac.shop/administrator/worknote/releases/tag/mobile-v1.1.2-beta.1",
+      "checksumUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.2-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "内置 GitHub Pages 官方免费升级地址，启动与回前台自动检查，无需手动设置。",
+        "「我的」增加 WorkNote 官网入口，展示真实运行截图、下载及使用说明。",
+        "保留七主题、本地优先与个人同步，原签名覆盖安装；更新设置可恢复默认。"
+      ]
+    },
+    {
+      "platform": "windows",
+      "version": "1.0.0",
+      "build": null,
+      "tag": "windows-v1.0.0-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T12:49:52+08:00",
+      "title": "Rust 原生桌面首个 Beta",
+      "requirements": "Windows x64 · 便携 ZIP · 未签名",
+      "size": 11172606,
+      "filename": "WorkNote-Windows-x64-beta.1.zip",
+      "downloads": [
+        {
+          "label": "下载 Windows ZIP",
+          "url": "https://git.i-nac.shop/administrator/worknote/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip"
+        }
+      ],
+      "releaseUrl": "https://git.i-nac.shop/administrator/worknote/releases/tag/windows-v1.0.0-beta.1",
+      "checksumUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/windows-v1.0.0-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "Rust + Slint + SQLite 原生软件渲染，无 Electron 或 WebView；三套主题共享数据。",
+        "工作台、项目/待办、看板、月历、甘特排期、速记、记录/汇报、附件和备份。",
+        "本地优先、可选云同步与协作。部分共享云端功能和全局搜索仍有差异。",
+        "Windows 交叉编译完成，尚未真实 Windows 主机验收；未签名可能出现 SmartScreen 提示。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.1.1",
+      "build": 3,
+      "tag": "mobile-v1.1.1-beta.1",
+      "latest": false,
+      "publishedAt": "2026-12-29T12:39:35+08:00",
+      "title": "主题原生化与应用内更新",
+      "requirements": "同原签名 · Android 7.0+ · 3 ABI",
+      "size": 81088609,
+      "filename": "WorkNote-v1.1.1-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/3.apk"
+        },
+        {
+          "label": "Git 仓库 APK",
+          "url": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.1-beta.1/WorkNote-v1.1.1-android.apk"
+        }
+      ],
+      "releaseUrl": "https://git.i-nac.shop/administrator/worknote/releases/tag/mobile-v1.1.1-beta.1",
+      "checksumUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.1-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "用原生渐变、波浪、矢量图标、文字与真实交互替换大块矩形贴图。",
+        "插画独立透明融合，改进七主题及登录页表现。",
+        "加入应用内版本检查、签名/包名/版本/大小/SHA-256 安全校验；需配置更新源。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.1.0",
+      "build": 2,
+      "tag": "mobile-v1.1.0-beta.1",
+      "latest": false,
+      "publishedAt": "2026-12-29T11:43:31+08:00",
+      "title": "七主题与本地优先",
+      "requirements": "同原签名 · Android 7.0+ · 3 ABI",
+      "size": 75546831,
+      "filename": "WorkNote-v1.1.0-android.apk",
+      "downloads": [
+        {
+          "label": "Git 仓库 APK",
+          "url": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.0-beta.1/WorkNote-v1.1.0-android.apk"
+        }
+      ],
+      "releaseUrl": "https://git.i-nac.shop/administrator/worknote/releases/tag/mobile-v1.1.0-beta.1",
+      "checksumUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.0-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "首次无需登录即可离线创建待办、日历排期、速记、照片、记录及汇报。",
+        "商务、二次元之外新增大肥鱼、纸间手账、夜幕极简、像素冒险与森屿治愈。",
+        "明确区分本地个人空间、显式个人云同步与共享云端协作；支持附件和重启恢复。",
+        "移动端原生组件与离线资源，一份 APK 集成七主题。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.0",
+      "build": 1,
+      "tag": "mobile-v1.0.0-beta.1",
+      "latest": false,
+      "publishedAt": "2026-12-28T22:33:56+08:00",
+      "title": "独立 Android 客户端首个 Beta",
+      "requirements": "原始发布签名 · Android 7.0+ · 3 ABI",
+      "size": 61053563,
+      "filename": "WorkNote-v1.0.0-android.apk",
+      "downloads": [
+        {
+          "label": "Git 仓库 APK",
+          "url": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.0.0-beta.1/WorkNote-v1.0.0-android.apk"
+        }
+      ],
+      "releaseUrl": "https://git.i-nac.shop/administrator/worknote/releases/tag/mobile-v1.0.0-beta.1",
+      "checksumUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.0.0-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "首个 React Native / Expo 独立原生 APK，内置 Hermes，不使用旧 TWA 网页壳。",
+        "商务与二次元双主题，工作台、待办、速记、日历及个人设置。",
+        "支持移动登录与权限；本版需要已部署的 WorkNote HTTPS 服务和账号。"
+      ]
+    }
+  ]
+}
