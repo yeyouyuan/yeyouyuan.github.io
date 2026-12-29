@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.2.1",
-    "versionCode": 11,
-    "size": 72911822,
-    "sha256": "a834f9e3669fae91d34801445334d908f4a96c707b130297957f3e071bd89bc0",
-    "notes": "像素主题采用浮层书签导航、系统字号和密度设置、独立我的与设置、项目与收藏、简化新建待办、独立收件箱与速记；修复全文查看和附件图片显示问题，保留原首页、其他主题与既有数据。",
-    "path": "/api/mobile/updates/android/11.apk"
+    "version": "1.2.2",
+    "versionCode": 12,
+    "size": 73592476,
+    "sha256": "505bea701ebc5227100a4f5fe3bfd3c3ec314d1d7ca45b5bbd8df74487191dab",
+    "notes": "修复启动升级提示、更新失败后重试和设置页更新流程；引入签名的兼容应用内热更新，Android 原生更新使用系统安全安装，保留本机数据。",
+    "path": "/api/mobile/updates/android/12.apk"
   }
 }

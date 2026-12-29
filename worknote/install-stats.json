@@ -3,7 +3,7 @@
   "downloads": {
     "status": "available",
     "source": "gitea-release-attachments",
-    "asOf": "2026-12-29T11:01:12Z",
+    "asOf": "2026-12-29T14:26:15Z",
     "androidRequests": 130,
     "windowsRequests": 6,
     "androidReleases": [
@@ -56,20 +56,26 @@
   "githubDownloads": {
     "status": "available",
     "source": "github-release-assets",
-    "asOf": "2026-12-29T11:01:16Z",
-    "androidRequests": 14,
+    "asOf": "2026-12-29T14:26:18Z",
+    "androidRequests": 18,
     "windowsRequests": 4,
     "androidReleases": [
       {
+        "tag": "mobile-v1.2.2-beta.1",
+        "version": "1.2.2",
+        "downloadRequests": 0,
+        "assetUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.2-beta.1/WorkNote-v1.2.2-android.apk"
+      },
+      {
         "tag": "mobile-v1.2.1-beta.1",
         "version": "1.2.1",
-        "downloadRequests": 0,
+        "downloadRequests": 3,
         "assetUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.1-beta.1/WorkNote-v1.2.1-android.apk"
       },
       {
         "tag": "mobile-v1.2.0-beta.1",
         "version": "1.2.0",
-        "downloadRequests": 2,
+        "downloadRequests": 3,
         "assetUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.0-beta.1/WorkNote-v1.2.0-android.apk"
       },
       {

@@ -3,10 +3,41 @@
   "releases": [
     {
       "platform": "android",
+      "version": "1.2.2",
+      "build": 12,
+      "tag": "mobile-v1.2.2-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T14:25:38Z",
+      "title": "应用内更新与升级提醒",
+      "requirements": "原签名覆盖升级 · Android 7.0+ · 3 ABI · 手机/平板",
+      "size": 73592476,
+      "filename": "WorkNote-v1.2.2-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Release APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.2-beta.1/WorkNote-v1.2.2-android.apk"
+        },
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/12.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.2.2-beta.1",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.2-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "修复启动升级提醒缺失，保留短退避重试及明示稍后",
+        "七套主题更新提示，设置页内一键下载",
+        "引入签名兼容资源热更新和真实资源版本标识",
+        "Android 原生更新符合系统安装规则，原签名覆盖升级",
+        "Android 16 真机更新与回滚仍待试用验证"
+      ]
+    },
+    {
+      "platform": "android",
       "version": "1.2.1",
       "build": 11,
       "tag": "mobile-v1.2.1-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T11:00:34Z",
       "title": "像素体验与快捷工作流",
       "requirements": "原签名覆盖升级 · Android 7.0+ · 3 ABI · 手机/平板",
