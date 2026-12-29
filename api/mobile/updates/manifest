@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.1.3",
-    "versionCode": 5,
-    "size": 81158241,
-    "sha256": "408934a7455a5031f620dca7ac5e500ed3e06a1546092579228f356b1dbda5c9",
-    "notes": "悬浮时间选择、拖动进度、自定义待办类型、动态速记横线、欢迎页与引导、七主题动画、双源测速与安全回退。",
-    "path": "/api/mobile/updates/android/5.apk"
+    "version": "1.1.4",
+    "versionCode": 6,
+    "size": 81166433,
+    "sha256": "412f94be10ef4b3066e651451a244ac1119054c374b6b13c153ad5dab391d065",
+    "notes": "修复 Android 原生首次保存未等待异步文件写入的问题；采用暂存、完整校验、双槽提交，附件同步修复，保留全部 1.1.3 功能和数据。",
+    "path": "/api/mobile/updates/android/6.apk"
   }
 }

@@ -47,7 +47,7 @@
   };
   const device=platformSent();
   const windowsZip='https://git.i-nac.shop/administrator/worknote/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip';
-  let currentAndroid={version:'1.1.3',path:'/api/mobile/updates/android/5.apk'};
+  let currentAndroid={version:'1.1.4',path:'/api/mobile/updates/android/6.apk'};
   function applyRecommendation() {
     const rec={
       android:['检测到 Android','推荐 Android '+currentAndroid.version+'（签名 Beta），一个 APK 包含全部七套主题。','下载 Android APK',currentAndroid.path,'download'],
