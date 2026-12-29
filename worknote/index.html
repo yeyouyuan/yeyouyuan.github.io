@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WorkNote · 把忙碌，写成进展</title>
+<meta name="description" content="WorkNote 是本地优先的个人工作管理工具。待办、日历、速记、工作记录，手机与桌面协同，让每一天的进展看得见。">
+<meta name="theme-color" content="#f6f8fb">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转至正文</a>
+<header class="site-header"><div class="shell nav">
+<a class="brand" href="./" aria-label="WorkNote 首页"><img src="assets/icon.svg" width="38" height="38" alt=""><span>WorkNote<small>工作笔记</small></span></a>
+<nav aria-label="主要导航"><a href="#features">功能</a><a href="#themes">主题</a><a href="#desktop">桌面端</a><a href="#faq">常见问题</a></nav>
+<a href="#download" class="button nav-cta">获取客户端 <span aria-hidden="true">↗</span></a>
+</div></header>
+<main id="main">
+<section class="hero shell">
+<div class="hero-content">
+<div class="eyebrow"><span class="status-dot"></span> 你的日常工作台 <span class="eyebrow-divider"></span> 本地优先</div>
+<h1>把忙碌，<br>写成<span>进展。</span></h1>
+<p class="lead">从临时想法到项目交付，让待办、日历、速记与工作记录连成一条线。少一点切换，多一点专注。</p>
+<div class="hero-actions"><a class="button primary android-download" href="/api/mobile/updates/android/3.apk"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg> 下载 Android</a><a class="button secondary" href="#features">探索功能 <span aria-hidden="true">↓</span></a></div>
+<div class="hero-note"><span>无需注册即可开始</span><span>7 套移动主题</span><span>Windows 原生 Beta</span></div>
+</div>
+<figure class="hero-visual">
+<div class="visual-top"><span>WORKNOTE / PRODUCT PREVIEW</span><span class="visual-dots"><i></i><i></i><i></i></span></div>
+<div class="hero-orbit"></div><div class="hero-orbit second"></div>
+<div class="desktop-frame"><div class="window-bar"><span><i></i><i></i><i></i></span><span>WorkNote · 今日工作</span><span>−　□　×</span></div><img src="assets/desktop-home.webp" alt="桌面原生运行预览，大肥鱼主题首页，包含日程、待办、项目进度和速记" width="1586" height="992" fetchpriority="high"></div>
+<div class="phone-frame"><div class="phone-camera"></div><img src="assets/mobile-whale-home.webp" alt="移动端大肥鱼主题，今天的待办和一周日期" width="780" height="1688" fetchpriority="high"></div>
+<div class="visual-label"><span class="status-dot"></span> <b>同一份工作节奏</b><small>手机速记，桌面整理</small></div>
+<figcaption>真实运行预览 · 移动端为窄屏 Web 预览；桌面端为 Linux 原生运行截图 · 模拟数据</figcaption>
+</figure>
+</section>
+<section class="proof"><div class="shell proof-grid"><div><strong>01</strong><span>不登录也能用<small>数据先存在本机</small></span></div><div><strong>07</strong><span>移动端主题<small>随时切换，不丢草稿</small></span></div><div><strong>03</strong><span>桌面端主题<small>Rust 原生客户端</small></span></div><div><strong>∞</strong><span>按需连接云端<small>配置自己的 WorkNote 服务</small></span></div></div></section>
+<section class="shell section" id="features">
+<div class="section-heading"><div><p class="kicker">01 / 工作流程</p><h2>记下每一件事，<br>也记下它的结果。</h2></div><p>不是把所有功能堆进一个页面，而是让日常工作有清晰的起点、过程和终点。</p></div>
+<div class="workflow">
+<div class="workflow-nav" role="tablist" aria-label="核心功能">
+<button id="feature-tab-0" role="tab" aria-controls="feature-panel" aria-selected="true" tabindex="0" data-feature="0"><span class="step">01</span><span><b>待办与项目</b><small>明确今天要完成什么</small></span><span aria-hidden="true">↗</span></button>
+<button id="feature-tab-1" role="tab" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="1"><span class="step">02</span><span><b>日历与排期</b><small>在时间线上安排工作</small></span><span aria-hidden="true">↗</span></button>
+<button id="feature-tab-2" role="tab" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="2"><span class="step">03</span><span><b>速记与收件箱</b><small>先捕捉，再整理</small></span><span aria-hidden="true">↗</span></button>
+<button id="feature-tab-3" role="tab" aria-controls="feature-panel" aria-selected="false" tabindex="-1" data-feature="3"><span class="step">04</span><span><b>工作记录与汇报</b><small>积累真实的工作轨迹</small></span><span aria-hidden="true">↗</span></button>
+</div>
+<div class="workflow-preview" role="tabpanel" id="feature-panel" aria-labelledby="feature-tab-0" tabindex="0">
+<div class="workflow-copy"><p class="kicker" id="feature-kicker">01 / TASKS</p><h3 id="feature-title">事情再多，也有先后。</h3><p id="feature-text">按项目组织任务，关注优先级、截止日期与进度；从列表或看板看清接下来要做什么。</p></div>
+<figure><img id="feature-image" src="assets/desktop-tasks.webp" alt="原生桌面端待办清单和详情编辑面板" width="1586" height="992" loading="lazy"><figcaption>桌面客户端实际运行预览（Linux 原生环境）</figcaption></figure>
+</div>
+</div>
+</section>
+<section id="themes" class="themes-section"><div class="shell section">
+<div class="section-heading"><div><p class="kicker">02 / 个性主题</p><h2>今天，<br>想用哪一种心情工作？</h2></div><p>七套移动主题，共用一份工作数据。主题改变的是氛围，不是你的工作习惯。</p></div>
+<div class="theme-stage">
+<div class="theme-panel">
+<div class="theme-meta"><p class="kicker">MOBILE / <span id="theme-index">01</span></p><span id="theme-tag" class="pill">温柔海洋</span></div>
+<h3 id="theme-title">大肥鱼</h3><p id="theme-copy">蓝色波浪与熟悉的角色，让忙碌的一天有一点轻松和陪伴。</p>
+<div class="theme-buttons" aria-label="选择移动端主题">
+<button data-theme="whale" aria-pressed="true"><i style="--swatch:#3972e8"></i>大肥鱼</button>
+<button data-theme="business" aria-pressed="false"><i style="--swatch:#266c67"></i>商务</button>
+<button data-theme="anime" aria-pressed="false"><i style="--swatch:#8d78cf"></i>二次元</button>
+<button data-theme="paper" aria-pressed="false"><i style="--swatch:#ba4c42"></i>纸间手账</button>
+<button data-theme="night" aria-pressed="false"><i style="--swatch:#3a344f"></i>夜幕极简</button>
+<button data-theme="pixel" aria-pressed="false"><i style="--swatch:#658a41"></i>像素冒险</button>
+<button data-theme="garden" aria-pressed="false"><i style="--swatch:#8b9b69"></i>森屿治愈</button>
+</div><small>在应用的「我的 → 界面主题」中自由切换。</small>
+</div>
+<figure class="theme-visual"><div class="theme-paper"><span>MY WORKSPACE</span><span>KEEP MOVING.</span></div><div class="theme-phone"><img id="theme-image" src="assets/mobile-whale-home.webp" alt="大肥鱼主题首页实际预览" width="780" height="1688" loading="lazy"></div><div class="theme-phone-side"><img id="theme-next-image" src="assets/mobile-business-home.webp" alt="商务主题首页实际预览" width="780" height="1688" loading="lazy"></div><figcaption>移动端真实窄屏运行预览（非手机真机截图）</figcaption></figure>
+</div>
+<div class="theme-strip" aria-label="七套主题浏览"><button data-theme="whale" aria-pressed="true"><img src="assets/mobile-whale-home.webp" alt="" loading="lazy"><span>大肥鱼</span></button><button data-theme="business" aria-pressed="false"><img src="assets/mobile-business-home.webp" alt="" loading="lazy"><span>商务</span></button><button data-theme="anime" aria-pressed="false"><img src="assets/mobile-anime-home.webp" alt="" loading="lazy"><span>二次元</span></button><button data-theme="paper" aria-pressed="false"><img src="assets/mobile-paper-home.webp" alt="" loading="lazy"><span>纸间手账</span></button><button data-theme="night" aria-pressed="false"><img src="assets/mobile-night-home.webp" alt="" loading="lazy"><span>夜幕极简</span></button><button data-theme="pixel" aria-pressed="false"><img src="assets/mobile-pixel-home.webp" alt="" loading="lazy"><span>像素冒险</span></button><button data-theme="garden" aria-pressed="false"><img src="assets/mobile-garden-home.webp" alt="" loading="lazy"><span>森屿治愈</span></button></div>
+</div></section>
+<section id="desktop" class="shell section">
+<div class="section-heading"><div><p class="kicker">03 / 桌面客户端</p><h2>大屏幕，<br>留给更专注的工作。</h2></div><p>基于 Rust 与 Slint 的独立桌面客户端，摒弃浏览器壳，采用本地数据库和原生绘制。Windows x64 Beta 已发布。</p></div>
+<div class="desktop-grid">
+<div class="desktop-showcase"><div class="desktop-tabs" aria-label="桌面主题"><button data-desktop="home" aria-pressed="true">大肥鱼</button><button data-desktop="business-home" aria-pressed="false">商务</button><button data-desktop="paper-home" aria-pressed="false">纸间手账</button></div><figure><img id="desktop-theme-image" src="assets/desktop-home.webp" alt="桌面大肥鱼主题首页" width="1586" height="992" loading="lazy"><figcaption>Linux 原生运行截图 · Windows 同源码交叉编译，非 Windows 真机截图</figcaption></figure></div>
+<div class="desktop-facts"><article><span class="fact-icon">R</span><h3>独立原生</h3><p>Rust / Slint，无 Electron 或 WebView 依赖。</p></article><article><span class="fact-icon">◫</span><h3>多视图</h3><p>待办清单、看板、月历、甘特图、工作记录和汇报。</p></article><article><span class="fact-icon">↘</span><h3>轻量设计</h3><p>Windows x64 压缩包约 10.7 MiB。实际 Windows 内存与安装运行仍待真机验证。</p></article></div>
+</div>
+<div class="desktop-gallery"><figure><img src="assets/desktop-board.webp" alt="四列待办看板实际界面" width="1586" height="992" loading="lazy"><figcaption>看板 · 按状态推进工作</figcaption></figure><figure><img src="assets/desktop-gantt.webp" alt="甘特图实际界面" width="1586" height="992" loading="lazy"><figcaption>甘特图 · 时间轴排期</figcaption></figure><figure><img src="assets/desktop-report.webp" alt="工作汇报实际界面" width="1586" height="992" loading="lazy"><figcaption>汇报 · 整理阶段进展</figcaption></figure></div>
+</section>
+<section class="local-section"><div class="shell local-grid"><div><p class="kicker">04 / 本地优先</p><h2>自己的工作，<br>掌握在自己手中。</h2><p>首次打开即可使用，不强制填写服务器或登录账号。想要跨设备同步时，再连接你的 WorkNote 服务端。</p></div><div class="local-steps"><article><span>01</span><div><b>立即开始</b><p>离线新建待办、安排工作、记下想法。</p></div></article><article><span>02</span><div><b>按需连接</b><p>配置 WorkNote 服务地址，登录后使用支持的云端能力。</p></div></article><article><span>03</span><div><b>保留选择</b><p>主题偏好与本地记录不依赖账号；客户端云端能力存在阶段性差异。</p></div></article></div></div></section>
+<section class="shell section" id="download">
+<div class="section-heading"><div><p class="kicker">05 / 获取 WorkNote</p><h2>开始记录，<br>从今天开始。</h2></div><p>选择你的设备。当前为 Beta 测试阶段，建议使用示例或非关键数据体验，并定期备份。</p></div>
+<div class="download-grid">
+<article class="download-card featured"><div class="platform-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m7 7-2-3m12 3 2-3M3 17a9 9 0 0 1 18 0H3Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="8" cy="13" r="1" fill="currentColor"/><circle cx="16" cy="13" r="1" fill="currentColor"/></svg></div><div class="platform-heading"><h3>Android</h3><span class="pill">可下载</span></div><p>Android 7.0 及以上 · 三种 ABI · 七套主题集成在一个 APK。</p><div class="version"><b id="android-version">v1.1.1</b> <span id="android-size">77.3 MiB</span><span>签名 Beta</span></div><a class="button primary android-download" href="/api/mobile/updates/android/3.apk">下载 APK <span aria-hidden="true">↓</span></a><small>首次安装允许来自此来源安装应用；已有用户请直接覆盖安装。支持应用内检查升级。</small><details><summary>查看 SHA-256 与版本说明</summary><code id="android-sha">6254af929bb3f256bd5ae406afd5da29fd4dd60f6e5556045a5427ec025b19f5</code><p id="android-notes">七主题插画融合原生绘制；新增应用内安全升级；修复界面裁切、品牌截断与授权提示。</p><a href="/api/mobile/updates/manifest">版本清单</a></details></article>
+<article class="download-card"><div class="platform-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.2 11 4v7.5H3V5.2Zm9-1.35 9-1.35v9h-9V3.85ZM3 12.5h8V20l-8-1.15V12.5Zm9 0h9v9l-9-1.35V12.5Z"/></svg></div><div class="platform-heading"><h3>Windows</h3><span class="pill muted">Beta</span></div><p>Windows x64 · Rust 原生 · 三套主题 · 便携式 ZIP。</p><div class="version"><b>v1.0.0</b><span>10.7 MiB</span><span>未签名</span></div><a class="button secondary" href="https://git.i-nac.shop/administrator/worknote/releases/tag/windows-v1.0.0-beta.1">前往 Git Release <span aria-hidden="true">↗</span></a><small>需要 Git 仓库账号权限。解压运行 EXE；尚未进行真实 Windows 主机验收，可能触发 SmartScreen。</small></article>
+<article class="download-card"><div class="platform-icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M10 5h4m-3 14h2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div><div class="platform-heading"><h3>iOS</h3><span class="pill muted">待签名</span></div><p>独立原生客户端源码，已完成原生工程生成与 iOS bundle 导出。</p><div class="version"><b>开发构建</b><span>尚无 IPA</span></div><a class="button secondary" href="#ios-guide">查看运行指南 <span aria-hidden="true">↓</span></a><small>需要 macOS、Xcode 和 Apple 开发签名；暂未发布 App Store 或 TestFlight。</small></article>
+</div>
+</section>
+<section class="shell faq" id="faq"><div><p class="kicker">06 / FAQ</p><h2>你可能想知道。</h2></div><div class="faq-list">
+<details><summary>一定要登录或连接网络吗？</summary><p>不用。首次打开手机或桌面客户端可直接进入本地工作台。云端同步需要配置实际服务地址并登录，具体功能因客户端版本而异。</p></details>
+<details><summary>切换主题会丢失数据吗？</summary><p>不会。主题和业务数据分开保存，一套数据可以在不同主题中使用。</p></details>
+<details><summary>Android 如何升级？</summary><p>从本页下载最新签名 APK，直接覆盖安装，不要先卸载。支持应用内「我的 → 检查应用更新」；如需设置更新源，可使用本站公开版本清单。</p></details>
+<details id="ios-guide"><summary>iPhone 如何运行？</summary><p>目前没有公开下载的 IPA。开发者可在 macOS 上安装 Xcode、Node.js 与项目依赖，获取有权限的 WorkNote 源码后进入 mobile 目录，执行 npm ci、npx expo prebuild --platform ios、npx expo run:ios。连接实体设备时，需在 Xcode 中配置 Apple Team 和签名。暂未完成真实 iPhone 验收。</p></details>
+<details><summary>为什么 Windows 下载需要 Git 登录？</summary><p>当前 Windows Beta 通过项目的私有 Git Release 分发，需具备相应仓库访问权限。官网不公开存放未签名 Windows 安装包。</p></details>
+<details><summary>官网图片来自哪里？</summary><p>移动端图片来自真实 React Native Web 窄屏预览，桌面图片来自真实 Linux 原生运行环境，均为模拟任务数据，不是生成的设计稿或真实 Windows/Android/iOS 设备截图。</p></details>
+</div></section>
+</main>
+<footer><div class="shell footer-inner"><div><a class="brand" href="./"><img src="assets/icon.svg" width="38" height="38" alt=""><span>WorkNote<small>把忙碌，写成进展。</small></span></a><p>一款专注日常事务的工作管理工具。</p></div><div class="footer-links"><a href="#features">产品能力</a><a href="#download">获取客户端</a><a href="#faq">帮助</a><a href="../">返回简序 ↗</a></div><small>© 2026 WorkNote · 简序项目</small></div></footer>
+</body></html>
