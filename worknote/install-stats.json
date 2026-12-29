@@ -3,7 +3,7 @@
   "downloads": {
     "status": "available",
     "source": "gitea-release-attachments",
-    "asOf": "2026-12-29T06:58:19Z",
+    "asOf": "2026-12-29T07:04:57Z",
     "androidRequests": 130,
     "windowsRequests": 6,
     "androidReleases": [
@@ -56,10 +56,16 @@
   "githubDownloads": {
     "status": "available",
     "source": "github-release-assets",
-    "asOf": "2026-12-29T06:58:26Z",
+    "asOf": "2026-12-29T07:05:00Z",
     "androidRequests": 0,
     "windowsRequests": 2,
     "androidReleases": [
+      {
+        "tag": "mobile-v1.1.6-beta.1",
+        "version": "1.1.6",
+        "downloadRequests": 0,
+        "assetUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.6-beta.1/WorkNote-v1.1.6-android.apk"
+      },
       {
         "tag": "mobile-v1.1.5-beta.1",
         "version": "1.1.5",

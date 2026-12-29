@@ -3,10 +3,41 @@
   "releases": [
     {
       "platform": "android",
+      "version": "1.1.6",
+      "build": 8,
+      "tag": "mobile-v1.1.6-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T07:04:07Z",
+      "title": "平板独立工作台",
+      "requirements": "同原签名 · Android 7.0+ · 3 ABI · 手机/平板",
+      "size": 72272510,
+      "filename": "WorkNote-v1.1.6-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Release APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.6-beta.1/WorkNote-v1.1.6-android.apk"
+        },
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/8.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.1.6-beta.1",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.6-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "增加平板专用侧栏导航和独立工作台，不将手机卡片拉宽。工作台统计、日程与项目分区。",
+        "平板待办筛选与任务清单、宽屏表单、带事项标题的整月日历及每日安排，速记和收件箱分栏。",
+        "平板横竖屏与紧凑窗口自适应；普通手机保留原界面，主题和本地草稿跨窗口保留。",
+        "Android 平板允许旋转；iPad 支持四个方向，尚需 Apple 签名。七主题真实 Web 预览交互通过，实际 Android/iPad 硬件仍需检验。",
+        "保留 1.1.5 启动动画设置、可配置每日提醒、日期浮层、自动升级弹窗、GitHub 单源及原先存储修复。"
+      ]
+    },
+    {
+      "platform": "android",
       "version": "1.1.5",
       "build": 7,
       "tag": "mobile-v1.1.5-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T06:57:27Z",
       "title": "启动与排期体验优化",
       "requirements": "同原签名 · Android 7.0+ · 3 ABI",
