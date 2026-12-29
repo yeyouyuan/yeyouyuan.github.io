@@ -24,3 +24,16 @@
 @media(max-width:800px){.history-hero{grid-template-columns:1fr;gap:27px;padding-block:35px}.history-latest{grid-template-columns:1fr 1fr;align-items:center;column-gap:16px}.history-latest>.kicker,.history-latest>.button{grid-column:1/-1}.history-latest strong{font-size:18px;margin-top:4px}.history-latest small{font-size:10px}.history-card{grid-template-columns:175px 1fr}.history-card-meta{padding:17px}.history-card-body{padding:18px}.history-card-heading h3{font-size:20px}}
 @media(max-width:560px){.history-hero{gap:21px}.history-hero h1{font-size:43px}.history-hero>div:first-child>p:last-child{font-size:14px}.history-latest{display:flex;flex-direction:column;align-items:stretch;padding:15px}.history-latest strong{margin-top:5px}.history-list-section{padding-bottom:50px}.history-controls{align-items:flex-start;flex-direction:column;gap:9px}.history-filter button{font-size:12px}.history-card{grid-template-columns:1fr}.history-card-meta{border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:15px}.history-card h2{font-size:28px}.history-card-meta .pill{justify-self:end}.history-card-meta time{align-self:center;justify-self:end}.history-card-meta .history-size{grid-column:1/-1}.history-card-meta .history-requirements{grid-column:1/-1}.history-card-body{padding:16px}.history-card-heading{align-items:flex-start;flex-wrap:wrap;gap:9px}.history-card-heading h3{font-size:20px}.history-card-body ul{font-size:13px;margin:12px 0 16px}.history-actions{gap:7px}.history-actions .button{flex:1;justify-content:space-between;font-size:11px;padding:9px 10px}.history-actions .checksum-link{flex-basis:100%;padding-left:0}}
 .download-card .android-known-issue{background:#fff6e8;border:1px solid #f2dfb7;color:#87611b;padding:9px 11px;border-radius:8px;min-height:0;font-size:12px;line-height:1.6}.android-known-issue[hidden]{display:none}
+
+/* Release attachment requests, distinct from optional anonymous activation. */
+.download-stats{border:1px solid var(--line);border-radius:16px;background:#fff;padding:18px 21px;margin:0 0 15px;}
+.stats-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:13px;}
+.stats-header small{font-size:11px;color:var(--muted);}
+.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.stats-grid>div{display:flex;flex-direction:column;gap:6px;min-width:0;padding:10px 12px;border-left:2px solid #dee8ff;background:#f8faff;border-radius:8px;}
+.stats-grid small{font-size:12px;color:var(--muted);}
+.stats-grid strong{font-size:27px;line-height:1.2;color:var(--blue);font-variant-numeric:tabular-nums;}
+.stats-grid strong.install-count{font-size:17px;}
+.stats-grid span{font-size:11px;line-height:1.6;color:var(--muted);}
+.stats-scope{font-size:11px;line-height:1.7;color:var(--muted);margin-top:9px;}
+@media(max-width:600px){.download-stats{padding:14px;}.stats-grid{grid-template-columns:1fr 1fr;gap:8px;}.stats-grid>div:last-child{grid-column:span 2;}.stats-grid>div{padding:9px;}.stats-grid strong{font-size:23px;}}

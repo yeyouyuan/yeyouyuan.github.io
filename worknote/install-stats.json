@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "downloads": {
+    "status": "available",
+    "source": "gitea-release-attachments",
+    "asOf": "2026-12-29T06:23:50Z",
+    "androidRequests": 130,
+    "windowsRequests": 6,
+    "androidReleases": [
+      {
+        "tag": "mobile-v1.1.4-beta.1",
+        "version": "1.1.4",
+        "downloadRequests": 3,
+        "assetUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.4-beta.1/WorkNote-v1.1.4-android.apk"
+      },
+      {
+        "tag": "mobile-v1.1.3-beta.1",
+        "version": "1.1.3",
+        "downloadRequests": 3,
+        "assetUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.3-beta.1/WorkNote-v1.1.3-android.apk"
+      },
+      {
+        "tag": "mobile-v1.1.2-beta.1",
+        "version": "1.1.2",
+        "downloadRequests": 4,
+        "assetUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.2-beta.1/WorkNote-v1.1.2-android.apk"
+      },
+      {
+        "tag": "mobile-v1.1.1-beta.1",
+        "version": "1.1.1",
+        "downloadRequests": 113,
+        "assetUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.1-beta.1/WorkNote-v1.1.1-android.apk"
+      },
+      {
+        "tag": "mobile-v1.1.0-beta.1",
+        "version": "1.1.0",
+        "downloadRequests": 3,
+        "assetUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.1.0-beta.1/WorkNote-v1.1.0-android.apk"
+      },
+      {
+        "tag": "mobile-v1.0.0-beta.1",
+        "version": "1.0.0",
+        "downloadRequests": 4,
+        "assetUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v1.0.0-beta.1/WorkNote-v1.0.0-android.apk"
+      }
+    ],
+    "windowsReleases": [
+      {
+        "tag": "windows-v1.0.0-beta.1",
+        "version": "1.0.0",
+        "downloadRequests": 6,
+        "assetUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip"
+      }
+    ]
+  },
+  "githubDownloads": {
+    "status": "available",
+    "source": "github-release-assets",
+    "asOf": "2026-12-29T06:24:00Z",
+    "androidRequests": 0,
+    "windowsRequests": 0,
+    "androidReleases": [],
+    "windowsReleases": []
+  },
+  "installations": {
+    "status": "unconfigured",
+    "scope": "anonymous-opt-in-first-launch-reports",
+    "asOf": null,
+    "android": null,
+    "ios": null
+  }
+}
