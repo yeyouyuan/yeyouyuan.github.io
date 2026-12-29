@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.1.1",
-    "versionCode": 3,
+    "version": "1.1.2",
+    "versionCode": 4,
     "size": 81088609,
-    "sha256": "6254af929bb3f256bd5ae406afd5da29fd4dd60f6e5556045a5427ec025b19f5",
-    "notes": "七主题插画融合原生绘制；新增应用内安全升级；修复界面裁切、品牌截断与授权提示。",
-    "path": "/api/mobile/updates/android/3.apk"
+    "sha256": "956599fd7572962ae8885132c8dc30448b6821799aae675f0ac71b59d2d4d528",
+    "notes": "内置官方免费升级源与 WorkNote 官网入口；自定义更新服务器可覆盖及恢复默认。",
+    "path": "/api/mobile/updates/android/4.apk"
   }
 }
