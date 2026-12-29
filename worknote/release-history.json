@@ -3,10 +3,42 @@
   "releases": [
     {
       "platform": "android",
+      "version": "1.1.7",
+      "build": 9,
+      "tag": "mobile-v1.1.7-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T07:21:21Z",
+      "title": "用户操作闭环体验修正",
+      "requirements": "同原签名 · Android 7.0+ · 3 ABI · 手机/平板",
+      "size": 72280702,
+      "filename": "WorkNote-v1.1.7-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Release APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.7-beta.1/WorkNote-v1.1.7-android.apk"
+        },
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/9.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.1.7-beta.1",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.7-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "保护未保存的速记及实际有修改的表单；登录、同步、退出/个人会话失效不丢本地同空间草稿，真正切换空间需确认并隔离数据。",
+        "本地速记转待办可直接选择截止时分；清空日期同时清空时分，旧服务器不接收新字段。",
+        "跨页面保持任务搜索、状态和类别；取消新建不重置筛选。收件箱可展全文并防止过期响应覆盖最新结果。",
+        "完成后指明自动工作记录及汇报入口，验证双击只保存一次、仅生成一条完成记录。",
+        "GitHub 清单回前台节流改为30分钟，保留24小时稍后提醒；不后台轮询、不强制更新。",
+        "57 项单测、三尺寸日常闭环、平板旋转脏表单单次保存、旧15组照片/七主题及两尺寸模拟账号隔离回归全部通过；Android/iPad 真机待验。"
+      ]
+    },
+    {
+      "platform": "android",
       "version": "1.1.6",
       "build": 8,
       "tag": "mobile-v1.1.6-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T07:04:07Z",
       "title": "平板独立工作台",
       "requirements": "同原签名 · Android 7.0+ · 3 ABI · 手机/平板",

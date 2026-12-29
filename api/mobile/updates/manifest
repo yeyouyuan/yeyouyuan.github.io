@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.1.6",
-    "versionCode": 8,
-    "size": 72272510,
-    "sha256": "d5ad8bf116ddc6873a25014d37d21eb58dc3e566ea7466baa20451eaf6a31426",
-    "notes": "新增平板独立工作台与侧边导航，横竖屏自适应日历、待办、速记、设置和宽屏表单；七主题共享数据，手机原布局不变。保留自动更新弹窗及全部 1.1.5 功能。",
-    "path": "/api/mobile/updates/android/8.apk"
+    "version": "1.1.7",
+    "versionCode": 9,
+    "size": 72280702,
+    "sha256": "4993ef2935ae6f66a99453714a46f3c072a13cad3b7bc884c33181e9ce99d7a9",
+    "notes": "修复关闭未保存表单无提示、登录期间速记草稿丢失、任务查询筛选切换重置、速记转待办无法设置时分、长收件箱文本显示等操作问题；更新清单回前台检查间隔30分钟，保留数据、主题及平板布局。",
+    "path": "/api/mobile/updates/android/9.apk"
   }
 }
