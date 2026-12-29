@@ -46,8 +46,9 @@
     return 'unknown';
   };
   const device=platformSent();
-  const windowsZip='https://git.i-nac.shop/administrator/worknote/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip';
-  let currentAndroid={version:'1.1.4',path:'/api/mobile/updates/android/6.apk'};
+  const windowsZip='https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip';
+  const officialManualRelease={version:'1.1.5',path:'https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.5-beta.1/WorkNote-v1.1.5-android.apk'};
+  let currentAndroid={...officialManualRelease};
   function applyRecommendation() {
     const rec={
       android:['检测到 Android','推荐 Android '+currentAndroid.version+'（签名 Beta），一个 APK 包含全部七套主题。','下载 Android APK',currentAndroid.path,'download'],
@@ -73,8 +74,9 @@
   fetch('/api/mobile/updates/manifest',{cache:'no-cache',credentials:'same-origin'}).then(r=>{if(!r.ok)throw Error('manifest unavailable');return r.json()}).then(m=>{
     const a=m.android;
     if(m.schema!==1||!a||!Number.isSafeInteger(a.versionCode)||a.versionCode<3||!/^\d+\.\d+\.\d+(?:[-.][\w.]+)?$/.test(a.version)||!Number.isSafeInteger(a.size)||a.size<=0||!/^[a-f0-9]{64}$/i.test(a.sha256)||a.path!=='/api/mobile/updates/android/'+a.versionCode+'.apk')return;
-    all('.android-download').forEach(link=>link.href=a.path);currentAndroid={version:a.version,path:a.path};applyRecommendation();
-    if(/^\d+\.\d+\.\d+$/.test(a.version))all('.android-mirror').forEach(link=>link.href='https://git.i-nac.shop/administrator/worknote/releases/download/mobile-v'+a.version+'-beta.1/WorkNote-v'+a.version+'-android.apk');
+    const manual=a.version===officialManualRelease.version?officialManualRelease.path:a.path;
+    all('.android-download').forEach(link=>link.href=manual);currentAndroid={version:a.version,path:manual};applyRecommendation();
+    all('.android-mirror').forEach(link=>link.href=a.path);
     $('#android-version').textContent='v'+a.version;$('#android-size').textContent=(a.size/1048576).toFixed(1)+' MiB';$('#android-sha').textContent=a.sha256;
     if(typeof a.notes==='string')$('#android-notes').textContent=a.notes;
   }).catch(()=>{});

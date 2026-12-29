@@ -3,7 +3,7 @@
   "downloads": {
     "status": "available",
     "source": "gitea-release-attachments",
-    "asOf": "2026-12-29T06:23:50Z",
+    "asOf": "2026-12-29T06:58:19Z",
     "androidRequests": 130,
     "windowsRequests": 6,
     "androidReleases": [
@@ -56,11 +56,25 @@
   "githubDownloads": {
     "status": "available",
     "source": "github-release-assets",
-    "asOf": "2026-12-29T06:24:00Z",
+    "asOf": "2026-12-29T06:58:26Z",
     "androidRequests": 0,
-    "windowsRequests": 0,
-    "androidReleases": [],
-    "windowsReleases": []
+    "windowsRequests": 2,
+    "androidReleases": [
+      {
+        "tag": "mobile-v1.1.5-beta.1",
+        "version": "1.1.5",
+        "downloadRequests": 0,
+        "assetUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.5-beta.1/WorkNote-v1.1.5-android.apk"
+      }
+    ],
+    "windowsReleases": [
+      {
+        "tag": "windows-v1.0.0-beta.1",
+        "version": "1.0.0",
+        "downloadRequests": 2,
+        "assetUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip"
+      }
+    ]
   },
   "installations": {
     "status": "unconfigured",

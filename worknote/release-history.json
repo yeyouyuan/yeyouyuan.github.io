@@ -3,10 +3,41 @@
   "releases": [
     {
       "platform": "android",
+      "version": "1.1.5",
+      "build": 7,
+      "tag": "mobile-v1.1.5-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T06:57:27Z",
+      "title": "启动与排期体验优化",
+      "requirements": "同原签名 · Android 7.0+ · 3 ABI",
+      "size": 72256126,
+      "filename": "WorkNote-v1.1.5-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Release APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.5-beta.1/WorkNote-v1.1.5-android.apk"
+        },
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/android/7.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.1.5-beta.1",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.1.5-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "使用真实 WorkNote 品牌启动图标替代 Expo 占位图；启动动画默认 0 秒，可设 0–3 秒。",
+        "每日提醒可手动配置当地时间，关掉提醒仍保留时间，同步更换系统计划。",
+        "日期统一为轻量悬浮月历，与时分滚轮同主题；快捷日期、手动输入、确认及取消。",
+        "按用户要求仅 GitHub Pages 官方自动升级；官网默认 GitHub Releases 下载，保留校验和签名验证。新增自动更新弹窗、立即更新和24小时稍后提醒。",
+        "保留 1.1.4 首次保存修复。55 项移动单元测试、启动、日期、提醒、七主题表单回归通过；Android 实机启动/通知/安装仍需复核。"
+      ]
+    },
+    {
+      "platform": "android",
       "version": "1.1.4",
       "build": 6,
       "tag": "mobile-v1.1.4-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T14:17:49+08:00",
       "title": "原生首次保存时序修复",
       "requirements": "同原签名 · Android 7.0+ · 3 ABI",
@@ -107,17 +138,22 @@
       "filename": "WorkNote-Windows-x64-beta.1.zip",
       "downloads": [
         {
+          "label": "GitHub Release ZIP",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip"
+        },
+        {
           "label": "下载 Windows ZIP",
           "url": "https://git.i-nac.shop/administrator/worknote/releases/download/windows-v1.0.0-beta.1/WorkNote-Windows-x64-beta.1.zip"
         }
       ],
       "releaseUrl": "https://git.i-nac.shop/administrator/worknote/releases/tag/windows-v1.0.0-beta.1",
-      "checksumUrl": "https://git.i-nac.shop/administrator/worknote/releases/download/windows-v1.0.0-beta.1/SHA256SUMS.txt",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.0.0-beta.1/SHA256SUMS.txt",
       "notes": [
         "Rust + Slint + SQLite 原生软件渲染，无 Electron 或 WebView；三套主题共享数据。",
         "工作台、项目/待办、看板、月历、甘特排期、速记、记录/汇报、附件和备份。",
         "本地优先、可选云同步与协作。部分共享云端功能和全局搜索仍有差异。",
-        "Windows 交叉编译完成，尚未真实 Windows 主机验收；未签名可能出现 SmartScreen 提示。"
+        "Windows 交叉编译完成，尚未真实 Windows 主机验收；未签名可能出现 SmartScreen 提示。",
+        "同一原发布 ZIP 已原样镜像到 GitHub Releases，默认下载减轻自建服务器带宽。"
       ]
     },
     {
