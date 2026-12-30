@@ -4,6 +4,38 @@
     {
       "platform": "android",
       "version": "1.0.2",
+      "build": 5,
+      "tag": "mobile-v1.0.2-beta.3",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-30T09:48:56Z",
+      "title": "七主题 · 流畅交互与外侧快捷标签",
+      "requirements": "新发行线同签名覆盖安装 · Android 7.0+ · 3 ABI · Beta 验收",
+      "size": 104523707,
+      "filename": "WorkNote-v1.0.2-android-beta.3.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.3/WorkNote-v1.0.2-android-beta.3.apk"
+        },
+        {
+          "label": "Git 备用 APK",
+          "url": "https://git.i-nac.shop/dot/worknote-mobile/releases/download/v1.0.2-beta.3/WorkNote-v1.0.2-android-beta.3.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.2-beta.3",
+      "sha256": "f29b9899e357f619dcf87a0564d2d446568ef0594f29da921eb98b181002f2fe",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.3/WorkNote-v1.0.2-android-beta.3.sha256.txt",
+      "notes": [
+        "Beta 测试版，正式推荐下载与应用内正式更新渠道仍为 1.0.0。新发行线同签名覆盖安装，建议先备份，不要卸载应用。",
+        "优化视觉连贯性：统一页面、菜单及浮层短距离过渡，保存提示不挤动界面，返回详情恢复列表滚动位置。",
+        "扇形快捷菜单轻柔展开，选中标签向外侧显示，适配窄屏、横屏和大字号。",
+        "291 项自动回归、七主题正常/减少动效及 Web 手机平板回归通过；Android 16 真机体验仍待验收。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.2",
       "build": 4,
       "tag": "mobile-v1.0.2-beta.2",
       "channel": "beta",
