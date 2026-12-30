@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "bge-small-zh-v1.5-q8_0",
+  "description": "BAAI BGE Chinese sentence embedding model, converted from official MIT weights. Optional download only; not a chat model.",
+  "source": "https://huggingface.co/BAAI/bge-small-zh-v1.5/tree/7999e1d3359715c523056ef9478215996d62a620",
+  "license": "MIT",
+  "licensePath": "LICENSE.txt",
+  "filename": "bge-zh-q8_0.gguf",
+  "bytes": 26390208,
+  "sha256": "2698779c8a4b64456bfcc9469bd9f9ff09ebef6d6eccef9503eeadb11a917bcb",
+  "quantization": "GGUF Q8_0",
+  "converter": "https://github.com/ggml-org/llama.cpp/tree/b13810",
+  "privacy": "Model weight download only. Work content is processed locally by the participating future native Android app."
+}
