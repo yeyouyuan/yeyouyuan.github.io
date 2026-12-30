@@ -3,6 +3,34 @@
   "releases": [
     {
       "platform": "android",
+      "version": "1.2.3",
+      "build": 13,
+      "tag": "mobile-preview-v1.2.3-beta.1",
+      "channel": "preview",
+      "latest": false,
+      "publishedAt": "2026-12-30T03:38:12Z",
+      "title": "七主题统一交互与数据保护",
+      "requirements": "独立安装 · Android 7.0+ · 3 ABI · 与旧版共存",
+      "size": 68067082,
+      "filename": "WorkNote-v1.2.3-coinstall-preview-android.apk",
+      "downloads": [
+        {
+          "label": "下载 1.2.3 共存预览 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-preview-v1.2.3-beta.1/WorkNote-v1.2.3-coinstall-preview-android.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-preview-v1.2.3-beta.1",
+      "sha256": "481c76814294d5086a5e73f52c452e9a8e72a16454defb53bd4a6dba32657774",
+      "notes": [
+        "七套主题统一导航和交互，优化独立平板布局。",
+        "待办草稿重启恢复、收件箱分页和编辑保护，完善附件原图与本地备份恢复。",
+        "更新弹窗和断点续传修复已纳入源码；预览版关闭正式 APK/OTA 更新和匿名启用统计，生产版同签名更新仍待验证。",
+        "253 项自动化回归通过，三 ABI 原生构建、APK 签名和 16 KiB 对齐校验通过；Android 真机仍待试用。",
+        "独立安装后名称为「WorkNote 预览版」，数据空间独立且初次为空；请保留原 WorkNote，不要卸载旧版。正式升级源仍是 1.2.2。"
+      ]
+    },
+    {
+      "platform": "android",
       "version": "1.2.2",
       "build": 12,
       "tag": "mobile-v1.2.2-beta.1",
