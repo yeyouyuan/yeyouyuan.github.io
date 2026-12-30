@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "channel": "beta",
+  "android": {
+    "version": "1.0.2-beta.3",
+    "versionCode": 5,
+    "size": 104523707,
+    "sha256": "f29b9899e357f619dcf87a0564d2d446568ef0594f29da921eb98b181002f2fe",
+    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.3/WorkNote-v1.0.2-android-beta.3.apk",
+    "notes": "像素风及七主题视觉连贯性、外侧快捷标签。测试通道，不影响正式版。"
+  }
+}
