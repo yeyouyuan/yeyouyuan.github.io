@@ -4,6 +4,38 @@
     {
       "platform": "android",
       "version": "1.0.2",
+      "build": 4,
+      "tag": "mobile-v1.0.2-beta.2",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-30T09:30:25Z",
+      "title": "像素风 · 智能理解与模型下载修复",
+      "requirements": "新发行线同签名覆盖安装 · Android 7.0+ · 3 ABI · Beta 验收",
+      "size": 104519611,
+      "filename": "WorkNote-v1.0.2-android-beta.2.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.2/WorkNote-v1.0.2-android-beta.2.apk"
+        },
+        {
+          "label": "Git 备用 APK",
+          "url": "https://git.i-nac.shop/dot/worknote-mobile/releases/download/v1.0.2-beta.2/WorkNote-v1.0.2-android-beta.2.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.2-beta.2",
+      "sha256": "a3e53c780511743dcef8502a04797665b972ae494211c77804ce0817c110ed5d",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.2/WorkNote-v1.0.2-android-beta.2.sha256.txt",
+      "notes": [
+        "Beta 测试版，正式推荐下载与应用内正式更新渠道保持 1.0.0。新发行线同签名可覆盖安装，建议先备份本地资料，不要卸载应用。",
+        "智能理解支持日常排期情境与明确的纠错建议：例如「5点半打开下班」建议为今日 17:30 打卡下班，保留原文，确认后保存；无需 Qwen。",
+        "Qwen 下载支持自动探测官方与 GitHub 下载源、手动切换、暂停续传、后台任务与明确的网络错误提示，严格校验模型文件。",
+        "289 项自动回归、42 项下载专项校验及实际 Web 表单保存测试通过；Android 真机录音、推理与手机网络下载仍待验收。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.2",
       "build": 3,
       "tag": "mobile-v1.0.2-beta.1",
       "channel": "beta",
