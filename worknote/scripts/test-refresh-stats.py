@@ -43,6 +43,12 @@ class RefreshTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             refresh.count_public_assets([], TS)
 
+    def test_relaunch_counts_separately_from_legacy_same_version(self):
+        rows = [android(refresh.GITHUB_SOURCE, "1.0.0", 5, 1),
+                release(refresh.GITHUB_ORIGIN, refresh.GITHUB_REPO_PATH, "mobile-v1.0.0-relaunch.1", "WorkNote-v1.0.0-android.apk", 8, 2)]
+        result = refresh.count_public_assets(rows, TS, refresh.GITHUB_SOURCE)
+        self.assertEqual(result["androidRequests"], 13)
+
     def test_invalid_assets_are_not_zero(self):
         record = android(refresh.GITEA_SOURCE, "1.2.3", 9, 2)
         for change in [{"download_count": True}, {"download_count": "-2"}, {"download_count": -1},

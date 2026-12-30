@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "android": {
+    "version": "1.0.0",
+    "versionCode": 1,
+    "size": 68067082,
+    "sha256": "8bef83066f15af01867eb8365b997915d80dfe5de90642efa770b0b2ce5eb3f0",
+    "notes": "全新 1.0.0 发行线，七主题统一导航、收件箱与编辑保护、草稿恢复、本地备份和附件保护。独立安装，旧版数据不自动迁移。",
+    "path": "/api/mobile/updates/v2/android/1.apk"
+  }
+}

@@ -3,10 +3,42 @@
   "releases": [
     {
       "platform": "android",
+      "version": "1.0.0",
+      "build": 1,
+      "tag": "mobile-v1.0.0-relaunch.1",
+      "channel": "relaunch",
+      "latest": true,
+      "publishedAt": "2026-12-30T05:17:05Z",
+      "title": "全新 1.0.0 · 新发行线",
+      "requirements": "独立安装 · Android 7.0+ · 3 ABI · 新签名线",
+      "size": 68067082,
+      "filename": "WorkNote-v1.0.0-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Release APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.0-relaunch.1/WorkNote-v1.0.0-android.apk"
+        },
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/v2/android/1.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.0-relaunch.1",
+      "sha256": "8bef83066f15af01867eb8365b997915d80dfe5de90642efa770b0b2ce5eb3f0",
+      "notes": [
+        "应用标识 shop.inac.worknote.app，versionCode=1，采用独立新发行线；旧版停止维护，仅归档。",
+        "新旧应用可以共存，不能覆盖旧版；旧版资料不会自动迁移，请保留原应用和重要资料。",
+        "七套主题统一导航与交互，改善收件箱分页、编辑保护、草稿恢复与独立平板布局。",
+        "提供本地备份导出和校验恢复；备份未加密，请妥善保存。",
+        "应用内更新使用独立 GitHub Pages v2 清单及新原生运行时；后续原生更新须保持新签名，Android 系统仍可要求安装确认。"
+      ]
+    },
+    {
+      "platform": "android",
       "version": "1.2.3",
       "build": 13,
       "tag": "mobile-preview-v1.2.3-beta.1",
-      "channel": "preview",
+      "channel": "archive",
       "latest": false,
       "publishedAt": "2026-12-30T03:38:12Z",
       "title": "七主题统一交互与数据保护",
@@ -26,7 +58,7 @@
         "待办草稿重启恢复、收件箱分页和编辑保护，完善附件原图与本地备份恢复。",
         "更新弹窗和断点续传修复已纳入源码；预览版关闭正式 APK/OTA 更新和匿名启用统计，生产版同签名更新仍待验证。",
         "253 项自动化回归通过，三 ABI 原生构建、APK 签名和 16 KiB 对齐校验通过；Android 真机仍待试用。",
-        "独立安装后名称为「WorkNote 预览版」，数据空间独立且初次为空；请保留原 WorkNote，不要卸载旧版。正式升级源仍是 1.2.2。"
+        "当时的独立预览应用，数据空间独立；已归档，不再维护。请保留旧应用及本地资料。"
       ]
     },
     {
@@ -34,7 +66,7 @@
       "version": "1.2.2",
       "build": 12,
       "tag": "mobile-v1.2.2-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T14:25:38Z",
       "title": "应用内更新与升级提醒",
       "requirements": "原签名覆盖升级 · Android 7.0+ · 3 ABI · 手机/平板",
@@ -58,7 +90,8 @@
         "引入签名兼容资源热更新和真实资源版本标识",
         "Android 原生更新符合系统安装规则，原签名覆盖升级",
         "Android 16 真机更新与回滚仍待试用验证"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -90,7 +123,8 @@
         "速记与收件箱分离、点击记录查看完整正文；图片预览按原比例显示，支持打开详情及放大。",
         "修复短文无法进入全文、长文本折叠和图片裁剪问题；保留以前的七套主题、扩展能力和签名数据，其他主题布局未重做。",
         "真实 React Native Web 运行及单元回归通过；仍需 Android 真机验证系统字号、附件解码、系统提醒和硬件相关操作。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -122,6 +156,33 @@
         "中文自然语言录入日期时间和重复计划，用户确认后一次保存；系统语音支持权限披露；Android 今日桌面小组件及快捷入口。",
         "可选前台个人云同步；局域网、蓝牙直连采用一次性完整邀请码/二维码和双方指纹，加密传输并保护冲突，不能把私有设备配置传到对端。",
         "七主题保留原角色、图标、字体与首页；手机、平板分别布局，更新弹窗及符合系统条件的一键升级。Android 真机射频、通知、语音及桌面宿主仍待验收。"
+      ],
+      "channel": "archive"
+    },
+    {
+      "platform": "windows",
+      "version": "1.0.1",
+      "build": null,
+      "tag": "windows-v1.0.1-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-29T07:39:27Z",
+      "title": "日常操作与数据保存体验改进",
+      "requirements": "Windows x64 · 便携 ZIP · 未签名",
+      "size": 13907309,
+      "filename": "WorkNote-Windows-x64-beta.1.zip",
+      "downloads": [
+        {
+          "label": "GitHub Release ZIP",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.0.1-beta.1/WorkNote-Windows-x64-beta.1.zip"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/windows-v1.0.1-beta.1",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.0.1-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "修正收件箱转换、归档及失败重试，防止重复创建或附件丢失。",
+        "改进工作日志编辑、待办日期／时间与进度选择，以及搜索、筛选。",
+        "通过官方 GitHub Release 检查更新；下载、校验后手动替换便携程序。",
+        "未签名 Beta，Windows 真机与输入法仍待验证。升级前备份本地数据。"
       ]
     },
     {
@@ -154,7 +215,8 @@
         "完成后指明自动工作记录及汇报入口，验证双击只保存一次、仅生成一条完成记录。",
         "GitHub 清单回前台节流改为30分钟，保留24小时稍后提醒；不后台轮询、不强制更新。",
         "57 项单测、三尺寸日常闭环、平板旋转脏表单单次保存、旧15组照片/七主题及两尺寸模拟账号隔离回归全部通过；Android/iPad 真机待验。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -185,7 +247,8 @@
         "平板横竖屏与紧凑窗口自适应；普通手机保留原界面，主题和本地草稿跨窗口保留。",
         "Android 平板允许旋转；iPad 支持四个方向，尚需 Apple 签名。七主题真实 Web 预览交互通过，实际 Android/iPad 硬件仍需检验。",
         "保留 1.1.5 启动动画设置、可配置每日提醒、日期浮层、自动升级弹窗、GitHub 单源及原先存储修复。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -216,7 +279,8 @@
         "日期统一为轻量悬浮月历，与时分滚轮同主题；快捷日期、手动输入、确认及取消。",
         "按用户要求仅 GitHub Pages 官方自动升级；官网默认 GitHub Releases 下载，保留校验和签名验证。新增自动更新弹窗、立即更新和24小时稍后提醒。",
         "保留 1.1.4 首次保存修复。55 项移动单元测试、启动、日期、提醒、七主题表单回归通过；Android 实机启动/通知/安装仍需复核。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -247,7 +311,8 @@
         "附件写入同步修复，保留旧版数据目录、快照和附件名，不自动删除或迁移历史记录。",
         "保留 1.1.3 所有主题、悬浮时间、进度、分类、速记、欢迎页、引导及双升级源体验。",
         "38 项移动测试通过（含 10 个原生异步存储契约回归）；另有真实异步磁盘重启/附件测试。实际 Android 手机仍需覆盖安装确认。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -280,7 +345,8 @@
         "GitHub Pages 与公开 Git 双升级源；同版本校验一致时小段测速，失败安全回退。",
         "共享云端新待办类别需配套后端；真机安装和软键盘体验仍需设备确认。",
         "已知问题：Android 原生首次保存可能因文件异步写入时序报错，此缺陷已在 1.1.4 修复；出现报错时先核对实际记录。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -309,14 +375,15 @@
         "内置 GitHub Pages 官方免费升级地址，启动与回前台自动检查，无需手动设置。",
         "「我的」增加 WorkNote 官网入口，展示真实运行截图、下载及使用说明。",
         "保留七主题、本地优先与个人同步，原签名覆盖安装；更新设置可恢复默认。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "windows",
       "version": "1.0.0",
       "build": null,
       "tag": "windows-v1.0.0-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T12:49:52+08:00",
       "title": "Rust 原生桌面首个 Beta",
       "requirements": "Windows x64 · 便携 ZIP · 未签名",
@@ -369,7 +436,8 @@
         "用原生渐变、波浪、矢量图标、文字与真实交互替换大块矩形贴图。",
         "插画独立透明融合，改进七主题及登录页表现。",
         "加入应用内版本检查、签名/包名/版本/大小/SHA-256 安全校验；需配置更新源。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -395,7 +463,8 @@
         "商务、二次元之外新增大肥鱼、纸间手账、夜幕极简、像素冒险与森屿治愈。",
         "明确区分本地个人空间、显式个人云同步与共享云端协作；支持附件和重启恢复。",
         "移动端原生组件与离线资源，一份 APK 集成七主题。"
-      ]
+      ],
+      "channel": "archive"
     },
     {
       "platform": "android",
@@ -420,7 +489,8 @@
         "首个 React Native / Expo 独立原生 APK，内置 Hermes，不使用旧 TWA 网页壳。",
         "商务与二次元双主题，工作台、待办、速记、日历及个人设置。",
         "支持移动登录与权限；本版需要已部署的 WorkNote HTTPS 服务和账号。"
-      ]
+      ],
+      "channel": "archive"
     }
   ]
 }
