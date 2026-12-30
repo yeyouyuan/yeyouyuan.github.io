@@ -43,3 +43,6 @@
 .tablet-showcase img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}
 .tablet-showcase figcaption{font-size:12px;line-height:1.6;color:var(--muted);margin:9px 2px 0}
 @media(max-width:680px){.tablet-showcase{grid-template-columns:1fr;gap:12px}.tablet-showcase figure:first-child{max-width:410px;width:100%;justify-self:center}}
+
+/* Beta is intentionally opt-in and visually secondary. */
+.beta-disclosure{border-top:1px solid var(--line);margin-top:0;padding-top:8px}.beta-disclosure>summary,.beta-history-disclosure>summary{font-size:12px;color:var(--muted);cursor:pointer;padding:8px 0;font-weight:500}.beta-download-content{padding:9px 0 3px;line-height:1.75;color:var(--muted);font-size:12px}.beta-download-content b{font-size:12px;color:var(--ink)}.beta-download-content p{margin:5px 0 9px}.beta-download-content a{display:inline-block;font-size:12px;text-decoration:underline}.beta-history-disclosure{margin-top:23px;border-top:1px solid var(--line);padding-top:9px}.beta-history-disclosure[hidden]{display:none!important}.beta-history-disclosure .beta-note{font-size:12px;color:var(--muted);line-height:1.7;margin:8px 0 14px}

@@ -9,7 +9,7 @@ data['releases'].sort(key=lambda r:datetime.fromisoformat(r['publishedAt']),reve
 latest={}
 previews={}
 for r in data['releases']:
-    if r.get('channel')=='archive':
+    if r.get('channel') in ('archive','beta'):
         r['latest']=False
         continue
     if r.get('channel')=='preview':
@@ -23,19 +23,22 @@ def card(r):
     p=r['platform']; name='Android' if p=='android' else 'Windows x64'
     date=datetime.fromisoformat(r['publishedAt']).astimezone(timezone(timedelta(hours=8))).strftime('%Y-%m-%d %H:%M')
     preview=r.get('channel')=='preview'
+    beta=r.get('channel')=='beta'
     archived=r.get('channel')=='archive'
     relaunch=r.get('channel')=='relaunch'
-    badge='旧发行线 · 停止维护' if archived else '最新共存预览' if preview else ('当前正式更新版' if r['latest'] and p=='android' else ('当前平台最新版' if r['latest'] else '历史版本'))
+    badge='测试版 · 自愿试用' if beta else '旧发行线 · 停止维护' if archived else '最新共存预览' if preview else ('当前正式更新版' if r['latest'] and p=='android' else ('当前平台最新版' if r['latest'] else '历史版本'))
     checksum=(f'<a class="checksum-link" href="{e(r['checksumUrl'])}">SHA-256 校验文件</a>' if r.get('checksumUrl') else f'<details><summary>SHA-256 校验值</summary><code style="overflow-wrap:anywhere">{e(r['sha256'])}</code></details>' if r.get('sha256') else '')
     size=f"{r['size']/1048576:.1f} MiB"
     build=f" · build {r['build']}" if r['build'] else ''
     links=''.join(f'<a class="button {"primary" if i==0 and (r["latest"] or preview) else "secondary"}" href="{e(d["url"])}">{e(d["label"])} <span aria-hidden="true">↓</span></a>' for i,d in enumerate(r['downloads']))
     notes=''.join('<li>'+e(n)+'</li>' for n in r['notes'])
     return f'''<article class="history-card" data-release-platform="{e(p)}" id="{e(r['tag'])}">
-  <div class="history-card-meta"><span class="history-platform">{e(name)}</span><span class="pill {'history-current' if (r['latest'] or preview) else 'muted'}">{badge}</span><h2>v{e(r['version'])}<small>{"新发行线 · 签名版" if relaunch else "旧发行线 · 归档" if archived else "共存预览 · Beta 1" if preview else "Beta 1"}</small></h2><time datetime="{e(r['publishedAt'])}">{date}</time><p class="history-size">{size}{build}</p><p class="history-requirements">{e(r['requirements'])}</p></div>
+  <div class="history-card-meta"><span class="history-platform">{e(name)}</span><span class="pill {'history-current' if (r['latest'] or preview) else 'muted'}">{badge}</span><h2>v{e(r['version'])}<small>{"新发行线 · 签名版" if relaunch else "旧发行线 · 归档" if archived else "共存预览 · Beta 1" if preview else "测试版 · Beta 1" if beta else "Beta 1"}</small></h2><time datetime="{e(r['publishedAt'])}">{date}</time><p class="history-size">{size}{build}</p><p class="history-requirements">{e(r['requirements'])}</p></div>
   <div class="history-card-body"><div class="history-card-heading"><div><p class="kicker">CHANGELOG / 功能更新</p><h3>{e(r['title'])}</h3></div><a class="history-release-link" href="{e(r['releaseUrl'])}">完整发布说明 ↗</a></div><ul>{notes}</ul><div class="history-actions">{links}{checksum}</div><p class="history-file">{e(r['filename'])}</p></div>
  </article>'''
-cards='\n'.join(card(r) for r in data['releases'])
+cards='\n'.join(card(r) for r in data['releases'] if r.get('channel')!='beta')
+beta_cards='\n'.join(card(r) for r in data['releases'] if r.get('channel')=='beta')
+beta_disclosure=(f'<details id="test-versions" class="beta-history-disclosure"><summary>参与测试（可选）</summary><p class="beta-note">测试版本仅供自愿体验，不是正式推荐版。建议备份本地资料。</p><div class="history-list">{beta_cards}</div></details>' if beta_cards else '')
 android_preview=previews.get('android')
 preview_summary=(f'<strong>Android <span>{e(android_preview['version'])}</span></strong><small>最新共存预览 · <a href="#{e(android_preview['tag'])}">查看并下载 ↗</a></small>' if android_preview else '')
 page=f'''<!doctype html>
@@ -53,6 +56,6 @@ page=f'''<!doctype html>
 </section>
 <div class="history-callout"><b>关于旧版下载</b><p>历史版本用于兼容性核对及回归测试，日常使用建议正式推荐版。Android 1.0.0 新发行线（shop.inac.worknote.app）与此前 1.0.0 Beta–1.2.x 为不同应用；独立安装，旧版数据不自动迁移。历史 Android 版本停止维护，仅保留下载。请勿卸载旧应用，以免丢失本地记录。新发行线后续更新采用独立 GitHub Pages v2 清单，Windows 下载维持现状。iOS 尚无公开签名 IPA；真实设备安装仍需验证。</p></div>
 <div class="history-controls"><div class="history-filters" aria-label="按平台筛选"><button aria-pressed="true" data-history-filter="all">全部版本</button><button aria-pressed="false" data-history-filter="android">Android</button><button aria-pressed="false" data-history-filter="windows">Windows</button></div><p id="history-count" role="status" aria-live="polite">{len(data['releases'])} 个已发布版本 · 时间为 UTC+8</p></div>
-<div class="history-list">{cards}</div></section></main>
+<div class="history-list">{cards}</div>{beta_disclosure}</section></main>
 <footer><div class="shell footer-inner"><div><a class="brand" href="./"><img src="assets/icon.svg" alt="" width="30" height="30"><span>WorkNote</span></a><p>把忙碌，写成进展。</p></div><div class="footer-links"><a href="./#features">产品功能</a><a href="./#download">下载推荐</a><a href="./#faq">常见问题</a><a href="releases.html">版本历史</a></div><small>真实 Git Release 记录 · 时间 UTC+8</small></div></footer></body></html>'''
 (root/'releases.html').write_text(page+'\n')
