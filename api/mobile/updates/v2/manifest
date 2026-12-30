@@ -1,11 +1,12 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.0.0",
-    "versionCode": 1,
-    "size": 68067082,
-    "sha256": "8bef83066f15af01867eb8365b997915d80dfe5de90642efa770b0b2ce5eb3f0",
-    "notes": "全新 1.0.0 发行线，七主题统一导航、收件箱与编辑保护、草稿恢复、本地备份和附件保护。独立安装，旧版数据不自动迁移。",
-    "path": "/api/mobile/updates/v2/android/1.apk"
-  }
+    "version": "1.0.2",
+    "versionCode": 7,
+    "size": 104527803,
+    "sha256": "66247cc288bd83ea561e6755ae31104549ddb0bf9aac9e74e638a87250135db9",
+    "notes": "正式 1.0.2：七主题视觉连贯性、轻柔过渡、扇形快捷菜单及外侧标签；本机智能理解、BGE 语义增强、离线语音、Qwen 按需下载与断点续传；Beta 与正式自动更新分离。原新发行线同签名覆盖保留资料。",
+    "path": "/api/mobile/updates/v2/android/7.apk"
+  },
+  "channel": "stable"
 }

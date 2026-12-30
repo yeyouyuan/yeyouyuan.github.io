@@ -4,6 +4,40 @@
     {
       "platform": "android",
       "version": "1.0.2",
+      "build": 7,
+      "tag": "mobile-v1.0.2",
+      "channel": "relaunch",
+      "latest": true,
+      "publishedAt": "2026-12-30T10:10:25Z",
+      "title": "正式 1.0.2 · 本地智能与流畅体验",
+      "requirements": "新发行线同签名覆盖安装 · Android 7.0+ · 3 ABI",
+      "size": 104527803,
+      "filename": "WorkNote-v1.0.2-android.apk",
+      "downloads": [
+        {
+          "label": "GitHub Release APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2/WorkNote-v1.0.2-android.apk"
+        },
+        {
+          "label": "GitHub Pages APK",
+          "url": "/api/mobile/updates/v2/android/7.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.2",
+      "sha256": "66247cc288bd83ea561e6755ae31104549ddb0bf9aac9e74e638a87250135db9",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2/WorkNote-v1.0.2-android.sha256.txt",
+      "notes": [
+        "新发行线正式版，已安装 1.0.0 或 1.0.2 Beta 可同签名覆盖安装并保留本地数据；此前旧发行线包名不同，请保留旧版和备份。",
+        "七主题场景与交互统一、像素风优先，页面、侧栏、弹层短距离动画和固定布局，返回待办详情保持滚动位置。扇形菜单长按滑选，选中文字外侧显示。",
+        "首装主题引导、过渡偏好、无边框动态语音插画、可编辑识别结果；本地智能理解支持日常行动、自然时分、保留原文和纠错确认。",
+        "BGE 中文语义增强、离线语音、可选 Qwen 按需下载；支持官方/GitHub 选源、暂停续传及明确网络错误。",
+        "正式与 Beta 更新通道隔离；正式版独立 r7 运行时，签名覆盖安装，Android 系统可能要求确认。Beta 用户可直接覆盖安装正式版退出测试通道。",
+        "294 项自动回归与实际 Web 使用流程通过；用户已确认测试体验，实体设备的网络与系统安装行为因设备而异。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.2",
       "build": 6,
       "tag": "mobile-v1.0.2-beta.4",
       "channel": "beta",
