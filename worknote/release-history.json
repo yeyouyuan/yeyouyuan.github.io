@@ -237,10 +237,6 @@
         {
           "label": "GitHub Release APK",
           "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.1-beta.1/WorkNote-v1.2.1-android.apk"
-        },
-        {
-          "label": "GitHub Pages APK",
-          "url": "/api/mobile/updates/android/11.apk"
         }
       ],
       "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.2.1-beta.1",
@@ -253,7 +249,8 @@
         "修复短文无法进入全文、长文本折叠和图片裁剪问题；保留以前的七套主题、扩展能力和签名数据，其他主题布局未重做。",
         "真实 React Native Web 运行及单元回归通过；仍需 Android 真机验证系统字号、附件解码、系统提醒和硬件相关操作。"
       ],
-      "channel": "archive"
+      "channel": "archive",
+      "sha256": "a834f9e3669fae91d34801445334d908f4a96c707b130297957f3e071bd89bc0"
     },
     {
       "platform": "android",
@@ -270,10 +267,6 @@
         {
           "label": "GitHub Release APK",
           "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.2.0-beta.1/WorkNote-v1.2.0-android.apk"
-        },
-        {
-          "label": "GitHub Pages APK",
-          "url": "/api/mobile/updates/android/10.apk"
         }
       ],
       "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.2.0-beta.1",
@@ -286,7 +279,8 @@
         "可选前台个人云同步；局域网、蓝牙直连采用一次性完整邀请码/二维码和双方指纹，加密传输并保护冲突，不能把私有设备配置传到对端。",
         "七主题保留原角色、图标、字体与首页；手机、平板分别布局，更新弹窗及符合系统条件的一键升级。Android 真机射频、通知、语音及桌面宿主仍待验收。"
       ],
-      "channel": "archive"
+      "channel": "archive",
+      "sha256": "b30cc96c887c6338e6ac00883ef271a011aa9ea9e51d397cd2e8f176c8bdbd84"
     },
     {
       "platform": "windows",
