@@ -43,6 +43,10 @@ class RefreshTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             refresh.count_public_assets([], TS)
 
+    def test_exact_suffixed_android_beta_counts(self):
+        row = release(refresh.GITHUB_ORIGIN, refresh.GITHUB_REPO_PATH, "mobile-v1.0.3-beta.1", "WorkNote-v1.0.3-android-beta.1.apk", 6, 93)
+        self.assertEqual(refresh.count_public_assets([row], TS, refresh.GITHUB_SOURCE)["androidRequests"], 6)
+
     def test_windows_setup_and_portable_are_independent_downloads(self):
         tag = "windows-v1.2.0-beta.1"
         name = "WorkNote-Windows-x64-Setup-v1.2.0-beta.1.exe"

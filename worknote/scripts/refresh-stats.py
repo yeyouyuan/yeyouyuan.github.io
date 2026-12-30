@@ -130,6 +130,8 @@ def count_public_assets(releases: list[dict], as_of: str, source: str = GITEA_SO
         if mobile:
             version = mobile.group(1)
             names = [f"WorkNote-v{version}-android.apk"]
+            if "-beta." in tag:
+                names.append(f"WorkNote-v{version}-android-beta.{tag.rsplit('.', 1)[-1]}.apk")
             dest = android
         else:
             version = desktop.group(1)  # type: ignore[union-attr]

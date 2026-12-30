@@ -3,10 +3,73 @@
   "releases": [
     {
       "platform": "windows",
+      "version": "1.2.1",
+      "build": null,
+      "tag": "windows-v1.2.1-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-30T12:17:07Z",
+      "title": "原生个人工作台 · 去团队化测试",
+      "requirements": "Windows x64 · 安装 EXE / 便携 ZIP · 未签名测试版",
+      "size": 13712955,
+      "filename": "WorkNote-Windows-x64-Setup-v1.2.1-beta.1.exe",
+      "downloads": [
+        {
+          "label": "GitHub 安装 EXE",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.1-beta.1/WorkNote-Windows-x64-Setup-v1.2.1-beta.1.exe"
+        },
+        {
+          "label": "GitHub 便携 ZIP",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.1-beta.1/WorkNote-Windows-x64-beta.1.zip"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/windows-v1.2.1-beta.1",
+      "sha256": "60b8c444391737fe86f2383028c4951e2cf8310066f40a6c9654e1d835a061ff",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.1-beta.1/WorkNote-Windows-x64-Setup-v1.2.1-beta.1.sha256.txt",
+      "notes": [
+        "统一使用本地个人工作空间，登录只用于个人云同步，移除团队、共享项目、成员及负责人入口。",
+        "保留三主题、原生桌面组件、任务、速记和局域网直连；同账号与安卓和 Web 共享服务器的核心数据。",
+        "59项核心测试和实际 Rust 接口通过；Windows x64 交叉编译、ZIP和NSIS实际解包352文件校验通过。",
+        "未签名测试版，尚未真实Windows系统安装和卸载。升级前备份；旧共享资料不自动迁入。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.3",
+      "build": 8,
+      "tag": "mobile-v1.0.3-beta.1",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-30T12:12:43Z",
+      "title": "独立个人工作空间 · 去团队化测试",
+      "requirements": "新发行线同签名 · Android 7.0+ · 3 ABI · Beta 手动测试",
+      "size": 104499131,
+      "filename": "WorkNote-v1.0.3-android-beta.1.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.1/WorkNote-v1.0.3-android-beta.1.apk"
+        },
+        {
+          "label": "Git 备用 APK",
+          "url": "https://git.i-nac.shop/attachments/56bc50aa-9459-4561-b539-33bb79f3141e"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.3-beta.1",
+      "sha256": "027a347a5afc6b952be7b6331743601d8fed7fcc83f44af8f0bc2955c801f2e6",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.1/WorkNote-v1.0.3-android-beta.1.sha256.txt",
+      "notes": [
+        "移除团队协作入口、成员和共享空间；保留本地优先、七主题、端侧模型、原有任务与速记功能。",
+        "登录仅用于个人云同步，通过同账号 Android / Web / Windows 核心数据双向验证，服务端对用户数据独立隔离。",
+        "296项自动测试及七主题浏览器交互流程通过，原证书、三ABI、ZIP和公网整包校验通过，Android 真机仍待验收。",
+        "版本号8高于正式1.0.2，安装前备份；旧稳定版无法保证覆盖降级。仅手动测试下载，正式更新源不变。"
+      ]
+    },
+    {
+      "platform": "windows",
       "version": "1.2.0",
       "build": null,
       "tag": "windows-v1.2.0-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-30T11:06:08Z",
       "title": "桌面原生体验 · 精简创建与智能排期",
       "requirements": "Windows x64 · 安装 EXE / 便携 ZIP · 未签名测试版",
