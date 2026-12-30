@@ -52,7 +52,7 @@
   function applyRecommendation() {
     const rec={
       android:['检测到 Android','推荐 Android '+currentAndroid.version+'（签名 Beta），一个 APK 包含全部七套主题。','下载 Android APK',currentAndroid.path,'download'],
-      windows:['检测到 Windows','推荐 Windows x64 原生便携版 Beta。适用于 x64 电脑，未签名，可能触发 SmartScreen。','下载 Windows x64',windowsZip,'download'],
+      windows:['检测到 Windows','官网推荐 Windows x64 1.0.0 便携 Beta。最新公开 1.0.1 可在版本记录查看；未签名，可能触发 SmartScreen。','下载 Windows x64',windowsZip,'download'],
       ios:['检测到 iPhone / iPad','目前暂无公开签名 IPA；iOS 源码可通过 macOS、Xcode 与 Apple 签名运行。','查看 iOS 运行指南','#ios-guide','guide'],
       macos:['检测到 macOS','目前尚未发布 macOS 桌面安装包。可以查看 Android、Windows 的下载，或 iOS 开发运行指南。','查看可用平台','#download','guide'],
       linux:['检测到 Linux / ChromeOS','目前尚未发布 Linux 或 ChromeOS 安装包；桌面运行预览不等同于发行版。','查看可用平台','#download','guide'],
@@ -64,7 +64,7 @@
     hero.href=rec[3];hero.dataset.kind=rec[4];$('#hero-download-label').textContent=rec[2];
     cta.href=rec[3];cta.textContent=rec[2]+' ↗';
     all('[data-platform-card]').forEach(card=>{const match=card.dataset.platformCard===device;card.classList.toggle('device-match-card',match);const badge=card.querySelector('.device-match');if(badge)badge.hidden=!match});
-    if($('#hero-version'))$('#hero-version').textContent='Android '+currentAndroid.version;
+    if($('#hero-version'))$('#hero-version').textContent=device==='windows'?'Windows 1.0.0 · 官网推荐':'Android '+currentAndroid.version;
     if($('#android-known-issue'))$('#android-known-issue').hidden=currentAndroid.version!=='1.1.3';
   }
   applyRecommendation();
