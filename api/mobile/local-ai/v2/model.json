@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "bge-small-zh-v1.5-q5_k_m",
+  "description": "BAAI BGE Chinese embedding model; optional smaller WorkNote domain-specialized candidate uses a separately trained application classification head. No raw user data.",
+  "source": "https://huggingface.co/BAAI/bge-small-zh-v1.5/tree/7999e1d3359715c523056ef9478215996d62a620",
+  "license": "MIT",
+  "licensePath": "LICENSE.txt",
+  "filename": "bge-zh-q5_k_m.gguf",
+  "bytes": 19399904,
+  "sha256": "0bf0e36ae1f127664c2e6ef00888ece0d448053e20f54f045c70a0021bd15a96",
+  "quantization": "GGUF Q5_K_M",
+  "converter": "https://github.com/ggml-org/llama.cpp/tree/b13810",
+  "privacy": "Model weight download only. Work content is processed locally by the participating future native Android app."
+}
