@@ -2,11 +2,11 @@
   "schema": 1,
   "channel": "beta",
   "android": {
-    "version": "1.0.2-beta.3",
-    "versionCode": 5,
-    "size": 104523707,
-    "sha256": "f29b9899e357f619dcf87a0564d2d446568ef0594f29da921eb98b181002f2fe",
-    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.3/WorkNote-v1.0.2-android-beta.3.apk",
-    "notes": "像素风及七主题视觉连贯性、外侧快捷标签。测试通道，不影响正式版。"
+    "version": "1.0.2-beta.4",
+    "versionCode": 6,
+    "size": 104527803,
+    "sha256": "e61e136922617b4c1ab27dd30cdfa41c430a30507cf6d3b46edaab7754a5fa0d",
+    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.4/WorkNote-v1.0.2-android-beta.4.apk",
+    "notes": "新增独立 Beta 自动更新通道；正式版不接收测试更新。继承 Beta 2/3 智能理解、模型下载和视觉交互修复。"
   }
 }

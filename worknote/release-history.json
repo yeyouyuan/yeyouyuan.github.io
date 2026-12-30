@@ -4,6 +4,38 @@
     {
       "platform": "android",
       "version": "1.0.2",
+      "build": 6,
+      "tag": "mobile-v1.0.2-beta.4",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-30T10:04:47Z",
+      "title": "独立测试版自动更新通道",
+      "requirements": "新发行线同签名覆盖安装 · Android 7.0+ · 3 ABI · Beta 验收",
+      "size": 104527803,
+      "filename": "WorkNote-v1.0.2-android-beta.4.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.4/WorkNote-v1.0.2-android-beta.4.apk"
+        },
+        {
+          "label": "Git 备用 APK",
+          "url": "https://git.i-nac.shop/dot/worknote-mobile/releases/download/v1.0.2-beta.4/WorkNote-v1.0.2-android-beta.4.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.2-beta.4",
+      "sha256": "e61e136922617b4c1ab27dd30cdfa41c430a30507cf6d3b46edaab7754a5fa0d",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.4/WorkNote-v1.0.2-android-beta.4.sha256.txt",
+      "notes": [
+        "Beta 版自动检查独立测试清单，正式安装包不会接收 Beta。已安装 Beta 2/3 可检查签名资源更新接入。",
+        "GitHub Release 下载支持范围续传和严格签名、长度及 SHA 验证，保留原本地数据。",
+        "继承 Beta 3 七主题视觉过渡及扇形外侧标签、Beta 2 智能理解和模型下载修复。",
+        "294 项自动测试、真实 Web 更新弹窗隔离验收及公开下载校验通过；实际 Android 系统安装仍需实机验证。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.2",
       "build": 5,
       "tag": "mobile-v1.0.2-beta.3",
       "channel": "beta",
