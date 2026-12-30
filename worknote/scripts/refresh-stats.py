@@ -129,30 +129,33 @@ def count_public_assets(releases: list[dict], as_of: str, source: str = GITEA_SO
         seen_tags.add(tag)
         if mobile:
             version = mobile.group(1)
-            name = f"WorkNote-v{version}-android.apk"
+            names = [f"WorkNote-v{version}-android.apk"]
             dest = android
         else:
             version = desktop.group(1)  # type: ignore[union-attr]
-            name = f"WorkNote-Windows-x64-beta.{desktop.group(2)}.zip"  # type: ignore[union-attr]
+            beta_no = desktop.group(2)  # type: ignore[union-attr]
+            names = [f"WorkNote-Windows-x64-beta.{beta_no}.zip",
+                     f"WorkNote-Windows-x64-Setup-v{version}-beta.{beta_no}.exe"]
             dest = windows
         assets = release.get("assets")
         if not isinstance(assets, list):
             raise ValueError("Missing assets metadata")
-        matches = [asset for asset in assets if isinstance(asset, dict) and asset.get("name") == name]
-        if not matches:
-            # An unrelated Release may use these tag names without publishing a package.
-            continue
-        if len(matches) != 1:
-            raise ValueError("Duplicate package attachment")
-        asset = matches[0]
-        download_url = f"{origin}{repo_path}/releases/download/{tag}/{name}"
-        asset_id, count = asset.get("id"), asset.get("download_count")
-        if asset.get("browser_download_url") != download_url or not valid_count(asset_id) or not asset_id or not valid_count(count):
-            raise ValueError("Invalid attachment metadata")
-        if asset_id in seen_ids:
-            raise ValueError("Duplicate attachment ID")
-        seen_ids.add(asset_id)
-        dest.append({"tag": tag, "version": version, "downloadRequests": count, "assetUrl": download_url})
+        for name in names:
+            matches = [asset for asset in assets if isinstance(asset, dict) and asset.get("name") == name]
+            if not matches:
+                # An unrelated Release may use these tag names without publishing a package.
+                continue
+            if len(matches) != 1:
+                raise ValueError("Duplicate package attachment")
+            asset = matches[0]
+            download_url = f"{origin}{repo_path}/releases/download/{tag}/{name}"
+            asset_id, count = asset.get("id"), asset.get("download_count")
+            if asset.get("browser_download_url") != download_url or not valid_count(asset_id) or not asset_id or not valid_count(count):
+                raise ValueError("Invalid attachment metadata")
+            if asset_id in seen_ids:
+                raise ValueError("Duplicate attachment ID")
+            seen_ids.add(asset_id)
+            dest.append({"tag": tag, "version": version, "downloadRequests": count, "assetUrl": download_url})
     if not android and source == GITEA_SOURCE:
         # This repository has published mobile APKs. Do not replace real counts
         # with zero if the API unexpectedly returns an empty/incomplete listing.

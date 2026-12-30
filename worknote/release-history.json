@@ -2,6 +2,38 @@
   "schema": 1,
   "releases": [
     {
+      "platform": "windows",
+      "version": "1.2.0",
+      "build": null,
+      "tag": "windows-v1.2.0-beta.1",
+      "latest": true,
+      "publishedAt": "2026-12-30T11:06:08Z",
+      "title": "桌面原生体验 · 精简创建与智能排期",
+      "requirements": "Windows x64 · 安装 EXE / 便携 ZIP · 未签名测试版",
+      "size": 13776216,
+      "filename": "WorkNote-Windows-x64-Setup-v1.2.0-beta.1.exe",
+      "downloads": [
+        {
+          "label": "GitHub 安装 EXE",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.0-beta.1/WorkNote-Windows-x64-Setup-v1.2.0-beta.1.exe"
+        },
+        {
+          "label": "GitHub 便携 ZIP",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.0-beta.1/WorkNote-Windows-x64-beta.1.zip"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/windows-v1.2.0-beta.1",
+      "sha256": "93e62701edc20494574cbfae12a4ef4b33fe9dcf5c243f0e44dea07216559f13",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.0-beta.1/WorkNote-Windows-x64-Setup-v1.2.0-beta.1.sha256.txt",
+      "notes": [
+        "新增中文安装向导（13.1 MiB），无需管理员权限、可选快捷方式、支持卸载。与便携 ZIP（17.3 MiB）349 个原发布文件逐项一致。真实 Windows 安装/卸载仍待验收。",
+        "新建待办仅需名称；选填日期、时分与进阶字段，右键快捷操作，独立全局搜索及收件箱全文。",
+        "原生 Rust/Slint 三套桌面主题；智能识别明确的中文日期和时分；真实界面渲染与一次保存回调通过。",
+        "Android 正式 1.0.2 和 Windows 使用同一兼容服务端已真实客户端代码双向同步测试通过：任务 ID、进度及附件原始字节一致，冲突不覆盖。",
+        "58 项核心测试及实际 Rust 云端接口通过；Linux 离屏真实渲染不等于 Windows 真机。"
+      ]
+    },
+    {
       "platform": "android",
       "version": "1.0.2",
       "build": 7,
@@ -321,7 +353,7 @@
       "version": "1.0.1",
       "build": null,
       "tag": "windows-v1.0.1-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-29T07:39:27Z",
       "title": "日常操作与数据保存体验改进",
       "requirements": "Windows x64 · 便携 ZIP · 未签名",

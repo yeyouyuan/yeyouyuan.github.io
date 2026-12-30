@@ -43,6 +43,21 @@ class RefreshTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             refresh.count_public_assets([], TS)
 
+    def test_windows_setup_and_portable_are_independent_downloads(self):
+        tag = "windows-v1.2.0-beta.1"
+        name = "WorkNote-Windows-x64-Setup-v1.2.0-beta.1.exe"
+        setup = {"id": 9, "name": name, "download_count": 7,
+                 "browser_download_url": f"{refresh.GITHUB_ORIGIN}{refresh.GITHUB_REPO_PATH}/releases/download/{tag}/{name}"}
+        row = release(refresh.GITHUB_ORIGIN, refresh.GITHUB_REPO_PATH, tag,
+                      "WorkNote-Windows-x64-beta.1.zip", 5, 8, extra=[setup])
+        result = refresh.count_public_assets([row], TS, refresh.GITHUB_SOURCE)
+        self.assertEqual(result["windowsRequests"], 12)
+        self.assertEqual(len(result["windowsReleases"]), 2)
+        invalid = json.loads(json.dumps(row))
+        invalid["assets"][-1]["browser_download_url"] = "https://evil.example/setup.exe"
+        with self.assertRaises(ValueError):
+            refresh.count_public_assets([invalid], TS, refresh.GITHUB_SOURCE)
+
     def test_relaunch_counts_separately_from_legacy_same_version(self):
         rows = [android(refresh.GITHUB_SOURCE, "1.0.0", 5, 1),
                 release(refresh.GITHUB_ORIGIN, refresh.GITHUB_REPO_PATH, "mobile-v1.0.0-relaunch.1", "WorkNote-v1.0.0-android.apk", 8, 2)]

@@ -54,7 +54,7 @@ page=f'''<!doctype html>
 </div>
 <p class="stats-scope">下载请求为公开 Releases 附件计数，含重复下载、重试及部分更新/测速请求，不含 GitHub Pages 静态下载；并非独立用户数。首次启用仅在自愿开启匿名统计且服务已部署时计入，不收集工作内容。</p><p class="stats-scope" data-worknote-stats-state></p>
 </section>
-<div class="history-callout"><b>关于旧版下载</b><p>历史版本用于兼容性核对及回归测试，日常使用建议正式推荐版。Android 1.0.0 新发行线（shop.inac.worknote.app）与此前 1.0.0 Beta–1.2.x 为不同应用；独立安装，旧版数据不自动迁移。历史 Android 版本停止维护，仅保留下载。请勿卸载旧应用，以免丢失本地记录。新发行线后续更新采用独立 GitHub Pages v2 清单，Windows 下载维持现状。iOS 尚无公开签名 IPA；真实设备安装仍需验证。</p></div>
+<div class="history-callout"><b>关于旧版下载</b><p>历史版本用于兼容性核对及回归测试，日常使用建议正式推荐版。Android 1.0.0 新发行线（shop.inac.worknote.app）与此前 1.0.0 Beta–1.2.x 为不同应用；独立安装，旧版数据不自动迁移。历史 Android 版本停止维护，仅保留下载。请勿卸载旧应用，以免丢失本地记录。新发行线后续更新采用独立 GitHub Pages v2 清单，Windows 最新 Beta 提供安装版及便携版，未完成真机验收，官网原推荐保持不变。iOS 尚无公开签名 IPA；真实设备安装仍需验证。</p></div>
 <div class="history-controls"><div class="history-filters" aria-label="按平台筛选"><button aria-pressed="true" data-history-filter="all">全部版本</button><button aria-pressed="false" data-history-filter="android">Android</button><button aria-pressed="false" data-history-filter="windows">Windows</button></div><p id="history-count" role="status" aria-live="polite">{len(data['releases'])} 个已发布版本 · 时间为 UTC+8</p></div>
 <div class="history-list">{cards}</div>{beta_disclosure}</section></main>
 <footer><div class="shell footer-inner"><div><a class="brand" href="./"><img src="assets/icon.svg" alt="" width="30" height="30"><span>WorkNote</span></a><p>把忙碌，写成进展。</p></div><div class="footer-links"><a href="./#features">产品功能</a><a href="./#download">下载推荐</a><a href="./#faq">常见问题</a><a href="releases.html">版本历史</a></div><small>真实 Git Release 记录 · 时间 UTC+8</small></div></footer></body></html>'''
