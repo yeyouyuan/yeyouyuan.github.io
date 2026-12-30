@@ -2,11 +2,11 @@
   "schema": 1,
   "channel": "beta",
   "android": {
-    "version": "1.0.2-beta.4",
-    "versionCode": 6,
-    "size": 104527803,
-    "sha256": "e61e136922617b4c1ab27dd30cdfa41c430a30507cf6d3b46edaab7754a5fa0d",
-    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.4/WorkNote-v1.0.2-android-beta.4.apk",
-    "notes": "新增独立 Beta 自动更新通道；正式版不接收测试更新。继承 Beta 2/3 智能理解、模型下载和视觉交互修复。"
+    "version": "1.0.3-beta.2",
+    "versionCode": 9,
+    "size": 98932583,
+    "sha256": "8058bc9d888b32d54714bdfe7a1f5249527797c2a9830b232e9f8980c9c327a7",
+    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.2/WorkNote-v1.0.3-android-beta.2.apk",
+    "notes": "新增可信局域网 HTTP 登录与同步（显式授权，默认 HTTPS）；保留原签名、个人工作空间及七主题。仅 Beta 通道。"
   }
 }
