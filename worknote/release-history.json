@@ -15,13 +15,17 @@
       "filename": "WorkNote-v1.0.2-android-beta.1.apk",
       "downloads": [
         {
-          "label": "下载测试 APK",
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.1/WorkNote-v1.0.2-android-beta.1.apk"
+        },
+        {
+          "label": "Git 备用 APK",
           "url": "https://git.i-nac.shop/dot/worknote-mobile/releases/download/v1.0.2-beta.1/WorkNote-v1.0.2-android-beta.1.apk"
         }
       ],
-      "releaseUrl": "https://git.i-nac.shop/dot/worknote-mobile/releases/tag/v1.0.2-beta.1",
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.2-beta.1",
       "sha256": "84ffea5ba7905bd1ad42c80d579f80d929599d7246c44187567c863b51c3d5d9",
-      "checksumUrl": "https://git.i-nac.shop/dot/worknote-mobile/releases/download/v1.0.2-beta.1/WorkNote-v1.0.2-android-beta.1.sha256.txt",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.2-beta.1/WorkNote-v1.0.2-android-beta.1.sha256.txt",
       "notes": [
         "测试版，正式推荐下载与应用内更新渠道保持 1.0.0。新发行线同签名可覆盖安装，建议先备份本地资料，不要卸载旧应用。",
         "像素主题优先：新扇形快捷菜单、长按麦克风录音、无边框动态插画与识别确认，确认保存前可修改草稿。",
