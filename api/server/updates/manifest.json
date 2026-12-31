@@ -1,1 +1,11 @@
-{"schema":1,"version":"1.0.3","publishedAt":"2026-12-31T09:42:53.000Z","packageUrl":"https://github.com/yeyouyuan/worknote-server-release/releases/download/server-v1.0.3/WorkNote-Server-v1.0.3.tar.gz","sha256":"e4b6a113407adeda8810251a348ecdda6083340bc8483dbdb64fe92fbbb07fbb","sizeBytes":5736231,"sourceCommit":"8a12e910da51cbf0ce2874a9f14a4a9c60b72093","notes":"1.0.3 安全加固与一键升级：Fastify 5.12.10 等生产依赖漏洞修复，本次 npm 审计 0 项已知漏洞；登录原子限流、明确可信反代、独立安全密钥检查。保留个人账号隔离、Android/Windows 同步与 Agent 功能。\n宿主独立更新服务：管理员点击一键更新，重新验签、下载、备份、健康检查、失败恢复；Web 不接触 Docker socket 或宿主令牌。\n首次从 1.0.2 升级必须按 PERSONAL_SERVER_1.0.3.md 备份、迁移可信反代 Compose、保留原密钥及数据，再一次性安装 host worker。旧版点击检查不会自动配置宿主。\n23 项服务端、15 项宿主替身/签名回归和 Web 构建通过，实际浏览器界面通过；真实 Docker/Nginx/systemd/Redis 及生产部署仍须在隔离副本验收。公网建议 HTTPS。","signature":"kpvXxH0/xpho05tx9eAqEveuSsgfCLsh5WEBsSl/HyH8stLMA0gxAwbPgXdl4hM+ESjbeT8Tg7C/O/vehY36CQ=="}
+{
+  "schema": 1,
+  "version": "1.0.4",
+  "publishedAt": "2026-12-31T10:03:05.506Z",
+  "packageUrl": "https://github.com/yeyouyuan/worknote-server-release/releases/download/server-v1.0.4/WorkNote-Server-v1.0.4.tar.gz",
+  "sha256": "838d9957aa2322afa842e108de51509214239798477eb0e952d3543483b4b831",
+  "sizeBytes": 5739247,
+  "sourceCommit": "d72dc1af73d5532042bb2ea61563dcccf0d82d17",
+  "notes": "1.0.4 七主题统一与多端主题同步；修复 HTTP 网页待办完成时 crypto.randomUUID 不可用的兼容异常，安全随机 UUID、完成/工作日志与撤销流程回归。新增请求早期鉴权、响应大小限制以及已知依赖安全漏洞修复。服务端私有签名包，1.0.3 宿主更新方式不变；更早版本先按 PERSONAL_SERVER_1.0.3.md 备份并迁移后安装 worker。HTTP 虽可用但不保护传输，公网推荐 HTTPS。真实 Docker / Nginx / systemd / Redis 部署仍需在隔离副本验收。",
+  "signature": "mZ4K0C9whFp7MsqNry+B4hlCH5sBlUNXzxCtjrUTM2rV4tdCN4MOJWBrAS78ygsZ+KsO37mwTrDfhbRWhLsYDQ=="
+}
