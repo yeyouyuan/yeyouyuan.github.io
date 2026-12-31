@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "version": "1.0.1",
+  "publishedAt": "2026-12-31T07:32:14.000Z",
+  "packageUrl": "https://github.com/yeyouyuan/worknote-server-release/releases/download/server-v1.0.1/WorkNote-Server-v1.0.1.tar.gz",
+  "sha256": "fccfeadc52c6ea0780537b0b9fcaa4b60286e9ecbb227fc75b9c091d9e26acb1",
+  "sizeBytes": 736175,
+  "sourceCommit": "2bb60d3ffcb4d17f3dededc449d046e98792514d",
+  "notes": "新增管理员专用系统更新：从 GitHub 官方签名清单检查版本和更新说明，私有发行包校验，部署宿主备份、升级和失败回滚。保留原服务端设置与个人同步/Agent。服务端及 Android 源码联调 9/9、升级工具测试 4/4 通过；真实 Docker 更新仍需部署环境验收。",
+  "signature": "5ENAgwDA0Wio7apSgzaDvFsgN2ZQqOpNHTxuA7M7JBLPmWuQuK7vOnWV80sE0E8OWkH0NUgaPsGg5z7HLWs/Cw=="
+}
