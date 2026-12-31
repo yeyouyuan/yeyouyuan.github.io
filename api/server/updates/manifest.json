@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.0.4",
-  "publishedAt": "2026-12-31T10:03:05.506Z",
-  "packageUrl": "https://github.com/yeyouyuan/worknote-server-release/releases/download/server-v1.0.4/WorkNote-Server-v1.0.4.tar.gz",
-  "sha256": "838d9957aa2322afa842e108de51509214239798477eb0e952d3543483b4b831",
-  "sizeBytes": 5739247,
-  "sourceCommit": "d72dc1af73d5532042bb2ea61563dcccf0d82d17",
-  "notes": "1.0.4 七主题统一与多端主题同步；修复 HTTP 网页待办完成时 crypto.randomUUID 不可用的兼容异常，安全随机 UUID、完成/工作日志与撤销流程回归。新增请求早期鉴权、响应大小限制以及已知依赖安全漏洞修复。服务端私有签名包，1.0.3 宿主更新方式不变；更早版本先按 PERSONAL_SERVER_1.0.3.md 备份并迁移后安装 worker。HTTP 虽可用但不保护传输，公网推荐 HTTPS。真实 Docker / Nginx / systemd / Redis 部署仍需在隔离副本验收。",
-  "signature": "mZ4K0C9whFp7MsqNry+B4hlCH5sBlUNXzxCtjrUTM2rV4tdCN4MOJWBrAS78ygsZ+KsO37mwTrDfhbRWhLsYDQ=="
+  "version": "1.0.5",
+  "publishedAt": "2026-12-31T10:18:19.024Z",
+  "packageUrl": "https://github.com/yeyouyuan/worknote-server-release/releases/download/server-v1.0.5/WorkNote-Server-v1.0.5.tar.gz",
+  "sha256": "08b6d4316b26d7d099b6372c29584503dac92b4f7c507083984720b6b5e86298",
+  "sizeBytes": 5747299,
+  "sourceCommit": "d63752e96cae9e880fc08961260f08e0ff42513a",
+  "notes": "1.0.5 服务端全功能显示修复：七主题全面浏览验收，修正收件箱、工作记录、汇报长文本超界，Markdown安全排版、项目筛选/日历、窄屏待办与用户管理、弹窗和图片、HTTP复制兼容；只读账号界面权限一致；修复 Agent 生成期间切换会话与停止错配。保留1.0.4跨端主题同步与安全加固、1.0.3宿主升级方式。公开源仅含签名元数据，源码包保持私有。生产宿主、实际设备和公网模型需部署者实测。较早版本首次升级请按 PERSONAL_SERVER_1.0.3.md 备份迁移并安装 worker。公网推荐 HTTPS。",
+  "signature": "8gpQu+my7JEqn/uqTxKlYn0T0Z4c/uGfQzP7FqbJEtQD/80M9AAolBtvjjSSCZGVEf0w0ra3Ng1bU7qhGr8xDQ=="
 }
