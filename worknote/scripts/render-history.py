@@ -25,6 +25,8 @@ def card(r):
     preview=r.get('channel')=='preview'
     beta=r.get('channel')=='beta'
     archived=r.get('channel')=='archive'
+    beta_number=r['tag'].rsplit('-beta.',1)[-1] if '-beta.' in r['tag'] else '1'
+    if not beta_number.isdigit(): beta_number='1'
     relaunch=r.get('channel')=='relaunch'
     badge='测试版 · 自愿试用' if beta else '旧发行线 · 停止维护' if archived else '最新共存预览' if preview else ('当前正式更新版' if r['latest'] and p=='android' else ('当前平台最新版' if r['latest'] else '历史版本'))
     checksum=(f'<a class="checksum-link" href="{e(r['checksumUrl'])}">SHA-256 校验文件</a>' if r.get('checksumUrl') else f'<details><summary>SHA-256 校验值</summary><code style="overflow-wrap:anywhere">{e(r['sha256'])}</code></details>' if r.get('sha256') else '')
@@ -33,7 +35,7 @@ def card(r):
     links=''.join(f'<a class="button {"primary" if i==0 and (r["latest"] or preview) else "secondary"}" href="{e(d["url"])}">{e(d["label"])} <span aria-hidden="true">↓</span></a>' for i,d in enumerate(r['downloads']))
     notes=''.join('<li>'+e(n)+'</li>' for n in r['notes'])
     return f'''<article class="history-card" data-release-platform="{e(p)}" id="{e(r['tag'])}">
-  <div class="history-card-meta"><span class="history-platform">{e(name)}</span><span class="pill {'history-current' if (r['latest'] or preview) else 'muted'}">{badge}</span><h2>v{e(r['version'])}<small>{"新发行线 · 签名版" if relaunch else "旧发行线 · 归档" if archived else "共存预览 · Beta 1" if preview else "测试版 · Beta 1" if beta else "Beta 1"}</small></h2><time datetime="{e(r['publishedAt'])}">{date}</time><p class="history-size">{size}{build}</p><p class="history-requirements">{e(r['requirements'])}</p></div>
+  <div class="history-card-meta"><span class="history-platform">{e(name)}</span><span class="pill {'history-current' if (r['latest'] or preview) else 'muted'}">{badge}</span><h2>v{e(r['version'])}<small>{"新发行线 · 签名版" if relaunch else "旧发行线 · 归档" if archived else "共存预览 · Beta 1" if preview else f"测试版 · Beta {beta_number}" if beta else "Beta 1"}</small></h2><time datetime="{e(r['publishedAt'])}">{date}</time><p class="history-size">{size}{build}</p><p class="history-requirements">{e(r['requirements'])}</p></div>
   <div class="history-card-body"><div class="history-card-heading"><div><p class="kicker">CHANGELOG / 功能更新</p><h3>{e(r['title'])}</h3></div><a class="history-release-link" href="{e(r['releaseUrl'])}">完整发布说明 ↗</a></div><ul>{notes}</ul><div class="history-actions">{links}{checksum}</div><p class="history-file">{e(r['filename'])}</p></div>
  </article>'''
 cards='\n'.join(card(r) for r in data['releases'] if r.get('channel')!='beta')

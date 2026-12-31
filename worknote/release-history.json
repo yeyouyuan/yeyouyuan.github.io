@@ -35,6 +35,33 @@
     {
       "platform": "android",
       "version": "1.0.3",
+      "build": 13,
+      "tag": "mobile-v1.0.3-beta.6",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-31T08:59:11Z",
+      "title": "云端 Agent · 模型选择与批量确认",
+      "requirements": "原签名 · Android 7.0+ · 3 ABI · 独立 Beta 更新",
+      "size": 106614237,
+      "filename": "WorkNote-v1.0.3-android-beta.6.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.6/WorkNote-v1.0.3-android-beta.6.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.3-beta.6",
+      "sha256": "8ac4408b894f0534e5364c2b56da8a8f6e0e6f5ed6e47f2a6bbc6517d534848c",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.6/WorkNote-v1.0.3-android-beta.6.apk.sha256.txt",
+      "notes": [
+        "在线 Agent 支持 HTTP 服务地址，保留本地 BGE、Qwen 及规则模式；选用实际模型、紧凑标注，详情可展开。使用 HTTP 有明文传输风险，正式使用建议 HTTPS。",
+        "云端 Agent v2 支持批量提案预览、逐项修改与选择、一次确认、安全同步与撤销；推荐服务端 1.0.2，旧服务器路径保留兼容。",
+        "354 项自动检查及七主题浏览器联调通过，原签名、三 ABI、16 KiB 对齐、ARM64 BGE/Qwen 原生包验证通过。真实 Android 16 及实际用户模型仍需测试；建议备份后覆盖安装。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.3",
       "build": 12,
       "tag": "mobile-v1.0.3-beta.5",
       "channel": "beta",
@@ -57,6 +84,90 @@
         "像素风按确认图重新实现工作台、智能安排、扇形菜单、速记、拍照、新建待办、语音、效率工具、收件箱、搜索及汇报，七套主题共用功能。",
         "在线使用服务端 Agent，本地使用端侧规则与已下载模型。写入待办前确认，保留原始速记和附件。在线 Agent 需服务端升级并配置 HTTPS、AI 权限，HTTP 登录与同步不变。",
         "335 项自动测试通过，原签名、三 ABI、16 KiB 对齐及 BGE/Qwen ARM64 原生验证通过。真机操作及视觉效果仍待实测。建议先备份覆盖安装，仅 Beta 通道。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.3",
+      "build": 11,
+      "tag": "mobile-v1.0.3-beta.4",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-31T03:49:53Z",
+      "title": "工作模式与本地智能修复",
+      "requirements": "原签名 · Android 7.0+ · 3 ABI · 独立 Beta 更新",
+      "size": 104531899,
+      "filename": "WorkNote-v1.0.3-android-beta.4.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.4/WorkNote-v1.0.3-android-beta.4.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.3-beta.4",
+      "sha256": "652fc15fa93ca1c53bdf5c01ef6c7601dcd6a2f0f42e840b9d3a5026ceabbc3b",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.4/WorkNote-v1.0.3-android-beta.4.sha256.txt",
+      "notes": [
+        "本地与在线同步可点击切换，首次安全合并后才开启自动同步，切回本地保留账号和资料。",
+        "恢复 BGE/Qwen ARM64 原生推理库；实际 APK 的 JNI 接口及 16 KiB ELF 验证通过。轻量/增强模式状态与不足提示清楚；模型权重按需下载。",
+        "新增待办长按删除确认及回收站恢复，保留原工作记录；保留七主题和公网 HTTP 登录。",
+        "305 项源码测试、七主题 Web 交互回归、原签名、三 ABI、16 KiB 对齐及公网整包校验通过。Android 真机安装、推理和同步仍待验收。建议先备份后覆盖安装，仅 Beta 通道，正式版不变。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.3",
+      "build": 10,
+      "tag": "mobile-v1.0.3-beta.3",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-31T03:01:03Z",
+      "title": "公网 HTTP · 直接内置修复",
+      "requirements": "新发行线同签名 · Android 7.0+ · 3 ABI · Beta 更新",
+      "size": 98932583,
+      "filename": "WorkNote-v1.0.3-android-beta.3.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.3/WorkNote-v1.0.3-android-beta.3.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.3-beta.3",
+      "sha256": "90f2008e9ff426b4417f5473f1fab670c048a71fbed3b17aaf81a23dbaf89179",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.3/WorkNote-v1.0.3-android-beta.3.sha256.txt",
+      "notes": [
+        "支持公网 IP、域名、IPv6 及局域网 HTTP 云登录与同步；默认 HTTPS，切换地址或端口须重新确认明文风险。",
+        "修复 Beta 2 资源更新入口限制，配置独立 r10 签名更新运行时；旧 Beta 2 请直接覆盖安装本版。",
+        "保留个人空间、本地优先、七主题及原有功能。299 项源码自动测试通过，完整 APK 原签名、三 ABI、16 KiB ZIP 对齐和公网校验通过；安卓真机待验收。",
+        "版本号 10，仅 Beta 通道；本版完整 APK 遗漏本地 BGE/Qwen ARM64 原生库，请覆盖安装 Beta 4 修复模型能力及工作模式。正式版保持不变。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.3",
+      "build": 9,
+      "tag": "mobile-v1.0.3-beta.2",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-30T16:48:28Z",
+      "title": "局域网 HTTP · 已由 Beta 3 替代",
+      "requirements": "新发行线同签名 · Android 7.0+ · 3 ABI · Beta 更新",
+      "size": 98932583,
+      "filename": "WorkNote-v1.0.3-android-beta.2.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.2/WorkNote-v1.0.3-android-beta.2.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.3-beta.2",
+      "sha256": "8058bc9d888b32d54714bdfe7a1f5249527797c2a9830b232e9f8980c9c327a7",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.2/WorkNote-v1.0.3-android-beta.2.sha256.txt",
+      "notes": [
+        "Beta 2 APK 内置局域网 HTTP。已发布 r9 公网 HTTP 签名资源，但旧测试通道入口未允许检查资源更新，原始 APK 无法可靠获取该修复。",
+        "默认 HTTPS，切换地址或端口必须重新确认。公网明文风险较高，密码和数据可能被截获或篡改，建议 HTTPS。",
+        "298 项自动测试通过，登录与同步界面测试通过，原证书、三 ABI、16 KiB 对齐与公网整包校验通过；真机待验收。",
+        "版本号 9，仅 Beta 通道。公网 IP、域名和 IPv6 HTTP 请下载 Beta 3 (build 10) 同签名 APK，直接覆盖安装；正式版不变。"
       ]
     },
     {

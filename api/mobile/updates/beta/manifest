@@ -2,11 +2,11 @@
   "schema": 1,
   "channel": "beta",
   "android": {
-    "version": "1.0.3-beta.5",
-    "versionCode": 12,
-    "size": 106560989,
-    "sha256": "367ee51efa7bffc84e8db727a3082af68cf835292d01e864aecbd455509b0535",
-    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.5/WorkNote-v1.0.3-android-beta.5.apk",
-    "notes": "新版智能工作台：像素风按确认稿重制、七主题快捷菜单、在线/本地 Agent、速记语音插画、效率工具、搜索与汇报。原签名覆盖升级，建议先备份；仅 Beta 通道。"
+    "version": "1.0.3-beta.6",
+    "versionCode": 13,
+    "size": 106614237,
+    "sha256": "8ac4408b894f0534e5364c2b56da8a8f6e0e6f5ed6e47f2a6bbc6517d534848c",
+    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.6/WorkNote-v1.0.3-android-beta.6.apk",
+    "notes": "在线 Agent 兼容 HTTP，服务端建议升级 1.0.2。实际模型标识、本地模型切换及紧凑展示；批量提案编辑、选择、确认、同步与撤销。原签名覆盖升级，建议备份；仅 Beta 通道。"
   }
 }
