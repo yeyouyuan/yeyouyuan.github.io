@@ -2,11 +2,11 @@
   "schema": 1,
   "channel": "beta",
   "android": {
-    "version": "1.0.3-beta.2",
-    "versionCode": 9,
+    "version": "1.0.3-beta.3",
+    "versionCode": 10,
     "size": 98932583,
-    "sha256": "8058bc9d888b32d54714bdfe7a1f5249527797c2a9830b232e9f8980c9c327a7",
-    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.2/WorkNote-v1.0.3-android-beta.2.apk",
-    "notes": "新增可信局域网 HTTP 登录与同步（显式授权，默认 HTTPS）；保留原签名、个人工作空间及七主题。仅 Beta 通道。"
+    "sha256": "90f2008e9ff426b4417f5473f1fab670c048a71fbed3b17aaf81a23dbaf89179",
+    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.3/WorkNote-v1.0.3-android-beta.3.apk",
+    "notes": "公网 IP、域名及 IPv6 HTTP 登录与同步直接内置，修复独立 Beta 资源更新检查；保留原签名、个人工作空间及七主题。建议先备份，同签名覆盖安装。仅 Beta 通道。"
   }
 }
