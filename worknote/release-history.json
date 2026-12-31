@@ -35,6 +35,33 @@
     {
       "platform": "android",
       "version": "1.0.3",
+      "build": 12,
+      "tag": "mobile-v1.0.3-beta.5",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-31T06:58:19Z",
+      "title": "新版智能工作台 · 像素风还原",
+      "requirements": "原签名 · Android 7.0+ · 3 ABI · 独立 Beta 更新",
+      "size": 106560989,
+      "filename": "WorkNote-v1.0.3-android-beta.5.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.5/WorkNote-v1.0.3-android-beta.5.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.3-beta.5",
+      "sha256": "367ee51efa7bffc84e8db727a3082af68cf835292d01e864aecbd455509b0535",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.5/WorkNote-v1.0.3-android-beta.5.apk.sha256.txt",
+      "notes": [
+        "像素风按确认图重新实现工作台、智能安排、扇形菜单、速记、拍照、新建待办、语音、效率工具、收件箱、搜索及汇报，七套主题共用功能。",
+        "在线使用服务端 Agent，本地使用端侧规则与已下载模型。写入待办前确认，保留原始速记和附件。在线 Agent 需服务端升级并配置 HTTPS、AI 权限，HTTP 登录与同步不变。",
+        "335 项自动测试通过，原签名、三 ABI、16 KiB 对齐及 BGE/Qwen ARM64 原生验证通过。真机操作及视觉效果仍待实测。建议先备份覆盖安装，仅 Beta 通道。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.3",
       "build": 8,
       "tag": "mobile-v1.0.3-beta.1",
       "channel": "beta",

@@ -2,11 +2,11 @@
   "schema": 1,
   "channel": "beta",
   "android": {
-    "version": "1.0.3-beta.4",
-    "versionCode": 11,
-    "size": 104531899,
-    "sha256": "652fc15fa93ca1c53bdf5c01ef6c7601dcd6a2f0f42e840b9d3a5026ceabbc3b",
-    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.4/WorkNote-v1.0.3-android-beta.4.apk",
-    "notes": "修复本地/在线模式切换、BGE/Qwen 原生推理库遗漏及长按删除；保留公网 HTTP、七主题、同签名。建议备份后覆盖安装，仅 Beta 通道。"
+    "version": "1.0.3-beta.5",
+    "versionCode": 12,
+    "size": 106560989,
+    "sha256": "367ee51efa7bffc84e8db727a3082af68cf835292d01e864aecbd455509b0535",
+    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.5/WorkNote-v1.0.3-android-beta.5.apk",
+    "notes": "新版智能工作台：像素风按确认稿重制、七主题快捷菜单、在线/本地 Agent、速记语音插画、效率工具、搜索与汇报。原签名覆盖升级，建议先备份；仅 Beta 通道。"
   }
 }
