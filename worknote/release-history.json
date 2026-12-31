@@ -35,6 +35,34 @@
     {
       "platform": "android",
       "version": "1.0.3",
+      "build": 14,
+      "tag": "mobile-v1.0.3-beta.7",
+      "channel": "beta",
+      "latest": false,
+      "publishedAt": "2026-12-31T10:41:18Z",
+      "title": "七主题跨端同步 · 移动功能优化与安全加固",
+      "requirements": "原签名 · Android 7.0+ · 3 ABI · 独立 Beta 更新",
+      "size": 106651213,
+      "filename": "WorkNote-v1.0.3-android-beta.7.apk",
+      "downloads": [
+        {
+          "label": "GitHub 测试 APK",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.7/WorkNote-v1.0.3-android-beta.7.apk"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/mobile-v1.0.3-beta.7",
+      "sha256": "f72756f8f107cf2b513febc95db97e7e3f613f7a10cbd299f1d4c1f15738863c",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.7/WorkNote-v1.0.3-android-beta.7.apk.sha256.txt",
+      "notes": [
+        "七套主题同账号跨端同步：在线切换同步到服务端和 Windows；未登录本地模式与离线变更按账号隔离。",
+        "优化待办快速创建/编辑/完成及收件箱原文保留、附件处理；云端 Agent 仍由服务端执行，按原流程确认与撤销。",
+        "安全加固：云端传输限制跳转、响应大小、账号绑定，Android 原生备份策略加强，生产依赖已知漏洞修复。公网 HTTP 明文传输风险不变，建议 HTTPS。",
+        "376 项自动测试、实际七主题业务界面与三端隔离主题联调通过；原签名 APK、三 ABI、16 KiB 对齐。真实 Android 设备及公网模型尚待验收，建议备份后覆盖升级。"
+      ]
+    },
+    {
+      "platform": "android",
+      "version": "1.0.3",
       "build": 13,
       "tag": "mobile-v1.0.3-beta.6",
       "channel": "beta",
