@@ -2,11 +2,11 @@
   "schema": 1,
   "channel": "beta",
   "android": {
-    "version": "1.0.3-beta.3",
-    "versionCode": 10,
-    "size": 98932583,
-    "sha256": "90f2008e9ff426b4417f5473f1fab670c048a71fbed3b17aaf81a23dbaf89179",
-    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.3/WorkNote-v1.0.3-android-beta.3.apk",
-    "notes": "公网 IP、域名及 IPv6 HTTP 登录与同步直接内置，修复独立 Beta 资源更新检查；保留原签名、个人工作空间及七主题。建议先备份，同签名覆盖安装。仅 Beta 通道。"
+    "version": "1.0.3-beta.4",
+    "versionCode": 11,
+    "size": 104531899,
+    "sha256": "652fc15fa93ca1c53bdf5c01ef6c7601dcd6a2f0f42e840b9d3a5026ceabbc3b",
+    "path": "/yeyouyuan/yeyouyuan.github.io/releases/download/mobile-v1.0.3-beta.4/WorkNote-v1.0.3-android-beta.4.apk",
+    "notes": "修复本地/在线模式切换、BGE/Qwen 原生推理库遗漏及长按删除；保留公网 HTTP、七主题、同签名。建议备份后覆盖安装，仅 Beta 通道。"
   }
 }
