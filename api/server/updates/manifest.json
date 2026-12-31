@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.0.5",
-  "publishedAt": "2026-12-31T10:18:19.024Z",
-  "packageUrl": "https://github.com/yeyouyuan/worknote-server-release/releases/download/server-v1.0.5/WorkNote-Server-v1.0.5.tar.gz",
-  "sha256": "08b6d4316b26d7d099b6372c29584503dac92b4f7c507083984720b6b5e86298",
-  "sizeBytes": 5747299,
-  "sourceCommit": "d63752e96cae9e880fc08961260f08e0ff42513a",
-  "notes": "1.0.5 服务端全功能显示修复：七主题全面浏览验收，修正收件箱、工作记录、汇报长文本超界，Markdown安全排版、项目筛选/日历、窄屏待办与用户管理、弹窗和图片、HTTP复制兼容；只读账号界面权限一致；修复 Agent 生成期间切换会话与停止错配。保留1.0.4跨端主题同步与安全加固、1.0.3宿主升级方式。公开源仅含签名元数据，源码包保持私有。生产宿主、实际设备和公网模型需部署者实测。较早版本首次升级请按 PERSONAL_SERVER_1.0.3.md 备份迁移并安装 worker。公网推荐 HTTPS。",
-  "signature": "8gpQu+my7JEqn/uqTxKlYn0T0Z4c/uGfQzP7FqbJEtQD/80M9AAolBtvjjSSCZGVEf0w0ra3Ng1bU7qhGr8xDQ=="
+  "version": "1.0.6",
+  "publishedAt": "2026-12-31T18:11:58.436Z",
+  "packageUrl": "https://github.com/yeyouyuan/worknote-server-release/releases/download/server-v1.0.6/WorkNote-Server-v1.0.6.tar.gz",
+  "sha256": "53fbca54ca886b94fa672adb4429474a540dfd10098f7a342fb54db292237c75",
+  "sizeBytes": 5833495,
+  "sourceCommit": "c2b5b33401fe00c26abdf48d252f289f02bba0be",
+  "notes": "服务端 v1.0.6：新增个人账号三端扩展同步协议（任务标签、子任务、重复任务、智能清单、日程、提醒、已结束专注、习惯、四象限），旧客户端兼容且保留扩展数据；新增六个内置个人插件，支持授权、安装、升级、启停、撤权、卸载与 CSV 导入确认；七主题同步页与插件市场适配。迁移006保留原始核心快照。新增同步能力需相应新客户端；生产升级请先备份并依既有宿主更新流程。\n",
+  "signature": "Pe4WRyOot/qfJS4ufgoBro7wA3sHGM1/1VDlmZ443OYTJjE31r8hAeP5uqkgDaLjt2mrWpDT9iQkCgBKHHGpDg=="
 }
