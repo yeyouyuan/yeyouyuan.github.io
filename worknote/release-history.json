@@ -3,10 +3,43 @@
   "releases": [
     {
       "platform": "windows",
+      "version": "1.2.2",
+      "build": null,
+      "tag": "windows-v1.2.2-beta.1",
+      "channel": "beta",
+      "latest": true,
+      "publishedAt": "2026-12-31T10:48:05Z",
+      "title": "七主题跨端同步 · 原生中文显示与安全加固",
+      "requirements": "Windows x64 · 安装 EXE / 便携 ZIP · 未签名测试版",
+      "size": 24688400,
+      "filename": "WorkNote-Windows-x64-Setup-v1.2.2-beta.1.exe",
+      "downloads": [
+        {
+          "label": "GitHub 安装 EXE",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.2-beta.1/WorkNote-Windows-x64-Setup-v1.2.2-beta.1.exe"
+        },
+        {
+          "label": "GitHub 便携 ZIP",
+          "url": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.2-beta.1/WorkNote-Windows-x64-beta.1.zip"
+        }
+      ],
+      "releaseUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/tag/windows-v1.2.2-beta.1",
+      "sha256": "f9c579c85ac1166eede47097246f99cc202c54cdf1087a11e5d264c9d4dc038e",
+      "checksumUrl": "https://github.com/yeyouyuan/yeyouyuan.github.io/releases/download/windows-v1.2.2-beta.1/SHA256SUMS.txt",
+      "notes": [
+        "原生 Rust/Slint 七主题及同账号云端主题同步；保留待办、工作台、Agent v2 与同进程固定桌面组件。",
+        "内置完整 Noto Sans CJK SC（SIL OFL 授权），无需安装系统字体，修复 Windows 缺字，包体增大以确保常用汉字覆盖。",
+        "安全加固：同步会话身份绑定、导入结构校验、附件处理及依赖修复。建议搭配服务端1.0.5。",
+        "77 项 Windows 原生测试、另2项隔离服务联调、真实鼠标键盘、47个正常/粗体中文字形及七主题28张原生截图通过。真实安装、覆盖升级、卸载验证317个文件且保留合成个人数据。",
+        "未签名测试版；用户实体 Win10/11、中文输入法及 Win+D 仍须实测。请先备份再覆盖安装/解压。"
+      ]
+    },
+    {
+      "platform": "windows",
       "version": "1.2.1",
       "build": null,
       "tag": "windows-v1.2.1-beta.1",
-      "latest": true,
+      "latest": false,
       "publishedAt": "2026-12-30T12:17:07Z",
       "title": "原生个人工作台 · 去团队化测试",
       "requirements": "Windows x64 · 安装 EXE / 便携 ZIP · 未签名测试版",
